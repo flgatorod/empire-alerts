@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 2325.0,
+    "age_min": 2340.0,
     "file": "2026-12-04-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-05T22:45:07",
+      "as_of": "2026-12-05T23:00:10",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -3892,7 +3892,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-06T03:45:07.131326+00:00",
+        "as_of": "2026-12-06T04:00:10.371004+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3926,8 +3926,8 @@
       }
     }
   },
-  "generated_at": "2026-12-06T03:45:05.970871+00:00",
-  "generated_at_et": "2026-12-05 22:45 EST",
+  "generated_at": "2026-12-06T04:00:09.187646+00:00",
+  "generated_at_et": "2026-12-05 23:00 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4109,10 +4109,8 @@
   ],
   "log_flags_today": {
     "dashboard.log": {
-      "count_today": 14,
+      "count_today": 1,
       "last": [
-        "2026-12-05 20:56:31,674 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
-        "2026-12-05 20:56:32,597 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
         "2026-12-05 21:18:47,590 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: ReadTimeout: HTTPSConnectionPool(host='api.schwabapi.com', port=443): Read timed out. (read timeout=10)"
       ]
     }
@@ -4123,11 +4121,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 1845.0,
+  "positions_handoff_age_min": 1860.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-06T03:43:19.749302+00:00",
-    "last_pull_ok": "2026-12-06T03:43:19.749302+00:00",
+    "last_poll": "2026-12-06T03:59:21.994853+00:00",
+    "last_pull_ok": "2026-12-06T03:59:21.994853+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
