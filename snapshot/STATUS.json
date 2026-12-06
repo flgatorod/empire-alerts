@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 2189.5,
+    "age_min": 2204.5,
     "file": "2026-12-04-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-05T20:29:36",
+      "as_of": "2026-12-05T20:44:39",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -3884,7 +3884,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-06T01:29:36.760158+00:00",
+        "as_of": "2026-12-06T01:44:39.598662+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3918,8 +3918,8 @@
       }
     }
   },
-  "generated_at": "2026-12-06T01:29:35.998465+00:00",
-  "generated_at_et": "2026-12-05 20:29 EST",
+  "generated_at": "2026-12-06T01:44:38.733201+00:00",
+  "generated_at_et": "2026-12-05 20:44 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4101,11 +4101,11 @@
   ],
   "log_flags_today": {
     "dashboard.log": {
-      "count_today": 21,
+      "count_today": 52,
       "last": [
-        "2026-12-05 20:29:31,365 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
-        "2026-12-05 20:29:32,184 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
-        "2026-12-05 20:29:36,307 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])"
+        "2026-12-05 20:44:31,684 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
+        "2026-12-05 20:44:32,811 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])",
+        "2026-12-05 20:44:39,066 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['message'])"
       ]
     }
   },
@@ -4115,11 +4115,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 1709.5,
+  "positions_handoff_age_min": 1724.6,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-06T01:29:02.220083+00:00",
-    "last_pull_ok": "2026-12-06T01:29:02.220083+00:00",
+    "last_poll": "2026-12-06T01:43:04.358804+00:00",
+    "last_pull_ok": "2026-12-06T01:43:04.358804+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
