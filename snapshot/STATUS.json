@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 835.1,
+    "age_min": 850.2,
     "file": "2026-12-07-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-07T21:55:26",
+      "as_of": "2026-12-07T22:10:31",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -572,10 +572,10 @@
       }
     },
     "health": {
-      "account_value": 222051.44,
+      "account_value": 222012.32,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.12933039299362345,
+      "cash_reserve_pct": 0.12935318184144015,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3896,7 +3896,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-08T02:55:26.864064+00:00",
+        "as_of": "2026-12-08T03:10:31.363176+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3930,8 +3930,8 @@
       }
     }
   },
-  "generated_at": "2026-12-08T02:55:25.824261+00:00",
-  "generated_at_et": "2026-12-07 21:55 EST",
+  "generated_at": "2026-12-08T03:10:29.146832+00:00",
+  "generated_at_et": "2026-12-07 22:10 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4120,6 +4120,14 @@
         "2026-12-07 07:01:20,427 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
       ]
     },
+    "dashboard.log": {
+      "count_today": 30,
+      "last": [
+        "2026-12-07 22:10:29,165 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
+        "2026-12-07 22:10:30,199 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
+        "2026-12-07 22:10:30,702 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction)."
+      ]
+    },
     "shadow-sweep.log": {
       "count_today": 12,
       "last": [
@@ -4143,11 +4151,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 355.4,
+  "positions_handoff_age_min": 370.4,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-08T02:54:28.443823+00:00",
-    "last_pull_ok": "2026-12-08T02:54:28.443823+00:00",
+    "last_poll": "2026-12-08T03:10:30.851568+00:00",
+    "last_pull_ok": "2026-12-08T03:10:30.851568+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
