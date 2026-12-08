@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 940.5,
+    "age_min": 955.6,
     "file": "2026-12-07-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-07T23:40:48",
+      "as_of": "2026-12-07T23:55:51",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -572,10 +572,10 @@
       }
     },
     "health": {
-      "account_value": 222379.69,
+      "account_value": 222502.22,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.12913949111090137,
+      "cash_reserve_pct": 0.12906837513800987,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3896,7 +3896,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-08T04:40:48.332514+00:00",
+        "as_of": "2026-12-08T04:55:51.969296+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3930,8 +3930,8 @@
       }
     }
   },
-  "generated_at": "2026-12-08T04:40:47.340332+00:00",
-  "generated_at_et": "2026-12-07 23:40 EST",
+  "generated_at": "2026-12-08T04:55:50.754882+00:00",
+  "generated_at_et": "2026-12-07 23:55 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4121,7 +4121,7 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 184,
+      "count_today": 158,
       "last": [
         "2026-12-07 23:26:32,413 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
         "2026-12-07 23:26:32,414 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
@@ -4151,11 +4151,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 460.7,
+  "positions_handoff_age_min": 475.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-08T04:40:44.287745+00:00",
-    "last_pull_ok": "2026-12-08T04:40:44.287745+00:00",
+    "last_poll": "2026-12-08T04:54:46.598069+00:00",
+    "last_pull_ok": "2026-12-08T04:54:46.598069+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
