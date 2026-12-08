@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 955.6,
+    "age_min": 970.6,
     "file": "2026-12-07-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-07T23:55:51",
+      "as_of": "2026-12-08T00:10:55",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -572,10 +572,10 @@
       }
     },
     "health": {
-      "account_value": 222502.22,
+      "account_value": 222746.01,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.12906837513800987,
+      "cash_reserve_pct": 0.12892711299295553,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3896,7 +3896,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-08T04:55:51.969296+00:00",
+        "as_of": "2026-12-08T05:10:55.664527+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3930,8 +3930,8 @@
       }
     }
   },
-  "generated_at": "2026-12-08T04:55:50.754882+00:00",
-  "generated_at_et": "2026-12-07 23:55 EST",
+  "generated_at": "2026-12-08T05:10:54.529481+00:00",
+  "generated_at_et": "2026-12-08 00:10 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4111,51 +4111,18 @@
       "running": false
     }
   ],
-  "log_flags_today": {
-    "calendar-refresh.log": {
-      "count_today": 44,
-      "last": [
-        "2026-12-07 07:01:19,309 [yfinance] ERROR: XLV: No earnings dates found, symbol may be delisted",
-        "2026-12-07 07:01:19,884 [yfinance] ERROR: HTTP Error 404: {\"quoteSummary\":{\"result\":null,\"error\":{\"code\":\"Not Found\",\"description\":\"No fundamentals data found for symbol: XLY\"}}}",
-        "2026-12-07 07:01:20,427 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
-      ]
-    },
-    "dashboard.log": {
-      "count_today": 158,
-      "last": [
-        "2026-12-07 23:26:32,413 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
-        "2026-12-07 23:26:32,414 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
-        "2026-12-07 23:26:32,552 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
-      ]
-    },
-    "shadow-sweep.log": {
-      "count_today": 12,
-      "last": [
-        "2026-12-07 14:35:28,397 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 48 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-07 16:05:16,098 [position_marks] INFO: shadow sweep 2026-12-07T16:05:01: 48 lifetime(s), 48 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-07 16:05:16,098 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 48 lifetime(s): {'PRICED': 48, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
-      ]
-    },
-    "shadow_sweep.log": {
-      "count_today": 12,
-      "last": [
-        "2026-12-07 14:35:28,397 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 48 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-07 16:05:16,098 [position_marks] INFO: shadow sweep 2026-12-07T16:05:01: 48 lifetime(s), 48 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-07 16:05:16,098 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 48 lifetime(s): {'PRICED': 48, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
-      ]
-    }
-  },
+  "log_flags_today": {},
   "positions_handoff": {
     "last_updated": "2026-12-07T21:00:04.483744+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 475.8,
+  "positions_handoff_age_min": 490.9,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-08T04:54:46.598069+00:00",
-    "last_pull_ok": "2026-12-08T04:54:46.598069+00:00",
+    "last_poll": "2026-12-08T05:10:49.299923+00:00",
+    "last_pull_ok": "2026-12-08T05:10:49.299923+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
