@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 178.2,
+    "age_min": 193.3,
     "file": "2026-12-08-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-08T10:58:20",
+      "as_of": "2026-12-08T11:13:24",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -575,10 +575,10 @@
       }
     },
     "health": {
-      "account_value": 219354.72,
+      "account_value": 218758.55,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.1309203649686681,
+      "cash_reserve_pct": 0.13127715465292672,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -607,7 +607,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 23.3,
+      "vix": 23.2,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3903,7 +3903,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-08T15:58:21.053136+00:00",
+        "as_of": "2026-12-08T16:13:24.239357+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3914,7 +3914,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-08T15:30:05.069172+00:00",
+        "db_mtime": "2026-12-08T16:05:19.878829+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3926,19 +3926,19 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
-          "last_ok": "2026-12-08T09:46:26",
+          "last_ok": "2026-12-08T11:01:24",
           "streak": 0
         },
         "csp_scan": {
           "last_fail": "2026-09-07T16:14:24",
-          "last_ok": "2026-12-08T09:49:10",
+          "last_ok": "2026-12-08T11:04:13",
           "streak": 0
         }
       }
     }
   },
-  "generated_at": "2026-12-08T15:58:20.057625+00:00",
-  "generated_at_et": "2026-12-08 10:58 EST",
+  "generated_at": "2026-12-08T16:13:23.225445+00:00",
+  "generated_at_et": "2026-12-08 11:13 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4128,39 +4128,57 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 4,
+      "count_today": 10,
       "last": [
-        "2026-12-08 09:46:18,598 [wheel.signal_engine] ERROR: Option chain lookup failed for GS: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-08 09:46:30,629 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD MRK chain failed: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-08 09:47:10,013 [wheel.signal_engine] WARNING: IV/HV spread calc failed for ADBE: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-08 11:00:30,489 [empire.dashboard] ERROR: CC scan RR: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-08 11:01:06,847 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD META chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-08 11:01:09,514 [empire.flow] WARNING: options_flow(NVDA) chain fetch failed: Expecting value: line 3 column 9 (char 22)"
+      ]
+    },
+    "gex_record.log": {
+      "count_today": 92,
+      "last": [
+        "2026-12-08 11:11:22,395 [empire.benchmark] WARNING: engine collateral lookup failed: no such table: positions",
+        "2026-12-08 11:11:22,396 [empire.benchmark_record] ERROR: engine collateral NOT AVAILABLE \u2014 collateral lookup failed: no such table: positions",
+        "2026-12-08 11:11:22,397 [empire.benchmark_record] INFO: DARK: LADDER EMPTY (0 of 4); engine collateral NOT AVAILABLE; ladder collateral $0.00; realized to date NOT AVAILABLE; risk-free NOT AVAILABLE (NOT_AVAILABLE_STALE: latest DGS3MO observation 2026-12-04 is 13 business days before 2026-12-23; the"
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 2,
+      "count_today": 4,
       "last": [
-        "2026-12-08 09:50:16,273 [position_marks] INFO: shadow sweep 2026-12-08T09:50:00: 49 lifetime(s), 46 priced, 3 no-quote, 0 failed, 0 with no trade, 1 newly admitted",
-        "2026-12-08 09:50:16,273 [empire.shadow_sweep] INFO: admitted 1 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 46, 'NO_QUOTE': 3, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-08 09:50:16,273 [empire.shadow_sweep] INFO: admitted 1 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 46, 'NO_QUOTE': 3, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-08 11:05:19,879 [position_marks] INFO: shadow sweep 2026-12-08T11:05:00: 49 lifetime(s), 47 priced, 2 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-08 11:05:19,880 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 2,
+      "count_today": 4,
       "last": [
-        "2026-12-08 09:50:16,273 [position_marks] INFO: shadow sweep 2026-12-08T09:50:00: 49 lifetime(s), 46 priced, 3 no-quote, 0 failed, 0 with no trade, 1 newly admitted",
-        "2026-12-08 09:50:16,273 [empire.shadow_sweep] INFO: admitted 1 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 46, 'NO_QUOTE': 3, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-08 09:50:16,273 [empire.shadow_sweep] INFO: admitted 1 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 46, 'NO_QUOTE': 3, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-08 11:05:19,879 [position_marks] INFO: shadow sweep 2026-12-08T11:05:00: 49 lifetime(s), 47 priced, 2 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-08 11:05:19,880 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]"
+      ]
+    },
+    "vix_record.log": {
+      "count_today": 163,
+      "last": [
+        "2026-12-08 11:11:47,579 [empire.gex_record] INFO: SMH: NO_QUOTE used=0 seen=0 net_gex=NOT AVAILABLE detail=empty or errored payload",
+        "2026-12-08 11:11:47,579 [empire.gex_record] INFO: CCJ: NO_QUOTE used=0 seen=0 net_gex=NOT AVAILABLE detail=empty or errored payload",
+        "2026-12-08 11:11:47,579 [empire.gex_record] INFO: UEC: NO_QUOTE used=0 seen=0 net_gex=NOT AVAILABLE detail=empty or errored payload"
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-08T15:30:05.073817+00:00",
+    "last_updated": "2026-12-08T16:00:03.195869+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 28.3,
+  "positions_handoff_age_min": 13.4,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-08T15:56:26.745353+00:00",
-    "last_pull_ok": "2026-12-08T15:56:26.745353+00:00",
+    "last_poll": "2026-12-08T16:12:30.055411+00:00",
+    "last_pull_ok": "2026-12-08T16:12:30.055411+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
