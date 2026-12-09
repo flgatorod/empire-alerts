@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 334.6,
+    "age_min": 349.7,
     "file": "2026-12-09-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-09T13:34:47",
+      "as_of": "2026-12-09T13:49:51",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -575,10 +575,10 @@
       }
     },
     "health": {
-      "account_value": 224435.57,
+      "account_value": 224241.55,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.1279565444996085,
+      "cash_reserve_pct": 0.12806725604599148,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3909,7 +3909,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-09T18:34:47.574780+00:00",
+        "as_of": "2026-12-09T18:49:52.106213+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3920,7 +3920,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-09T18:34:25.125688+00:00",
+        "db_mtime": "2026-12-09T18:35:20.880010+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3943,8 +3943,8 @@
       }
     }
   },
-  "generated_at": "2026-12-09T18:34:46.415303+00:00",
-  "generated_at_et": "2026-12-09 13:34 EST",
+  "generated_at": "2026-12-09T18:49:50.860596+00:00",
+  "generated_at_et": "2026-12-09 13:49 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4142,19 +4142,19 @@
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 6,
+      "count_today": 8,
       "last": [
-        "2026-12-09 11:05:21,173 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-09 12:35:21,963 [position_marks] INFO: shadow sweep 2026-12-09T12:35:04: 49 lifetime(s), 49 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-09 12:35:21,963 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-09 12:35:21,963 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-09 13:35:20,881 [position_marks] INFO: shadow sweep 2026-12-09T13:35:04: 49 lifetime(s), 49 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-09 13:35:20,881 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 6,
+      "count_today": 8,
       "last": [
-        "2026-12-09 11:05:21,173 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 47, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-09 12:35:21,963 [position_marks] INFO: shadow sweep 2026-12-09T12:35:04: 49 lifetime(s), 49 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-09 12:35:21,963 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-09 12:35:21,963 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-09 13:35:20,881 [position_marks] INFO: shadow sweep 2026-12-09T13:35:04: 49 lifetime(s), 49 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-09 13:35:20,881 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 49 lifetime(s): {'PRICED': 49, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     }
   },
@@ -4164,11 +4164,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 4.7,
+  "positions_handoff_age_min": 19.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-09T18:33:16.682256+00:00",
-    "last_pull_ok": "2026-12-09T18:33:16.682256+00:00",
+    "last_poll": "2026-12-09T18:49:19.553075+00:00",
+    "last_pull_ok": "2026-12-09T18:49:19.553075+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
