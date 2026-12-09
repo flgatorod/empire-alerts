@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 1307.7,
+    "age_min": 1322.7,
     "file": "2026-12-08-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-09T05:47:47",
+      "as_of": "2026-12-09T06:02:50",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -575,10 +575,10 @@
       }
     },
     "health": {
-      "account_value": 220171.6,
+      "account_value": 220553.69,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.1304346246291529,
+      "cash_reserve_pct": 0.13020865803696144,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -604,10 +604,10 @@
       "open_csps": 0,
       "pct_deployed": 0.0,
       "sector_exposure": {},
-      "term_structure": "backwardation",
+      "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 22.9,
+      "vix": 22.6,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3907,7 +3907,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-09T10:47:47.617381+00:00",
+        "as_of": "2026-12-09T11:02:50.821929+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3941,8 +3941,8 @@
       }
     }
   },
-  "generated_at": "2026-12-09T10:47:46.656647+00:00",
-  "generated_at_et": "2026-12-09 05:47 EST",
+  "generated_at": "2026-12-09T11:02:49.849002+00:00",
+  "generated_at_et": "2026-12-09 06:02 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4129,11 +4129,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 827.7,
+  "positions_handoff_age_min": 842.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-09T10:45:48.544634+00:00",
-    "last_pull_ok": "2026-12-09T10:45:48.544634+00:00",
+    "last_poll": "2026-12-09T11:01:53.291744+00:00",
+    "last_pull_ok": "2026-12-09T11:01:53.291744+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
