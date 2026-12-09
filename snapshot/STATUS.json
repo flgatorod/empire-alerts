@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 78.5,
+    "age_min": 93.5,
     "file": "2026-12-09-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-09T09:18:37",
+      "as_of": "2026-12-09T09:33:40",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -575,10 +575,10 @@
       }
     },
     "health": {
-      "account_value": 222787.26,
+      "account_value": 223951.13,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.1289032415946944,
+      "cash_reserve_pct": 0.1282333337634867,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3907,7 +3907,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-09T14:18:37.697054+00:00",
+        "as_of": "2026-12-09T14:33:40.974174+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3918,7 +3918,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-09T12:04:11.207557+00:00",
+        "db_mtime": "2026-12-09T14:30:02.499303+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3941,8 +3941,8 @@
       }
     }
   },
-  "generated_at": "2026-12-09T14:18:36.751683+00:00",
-  "generated_at_et": "2026-12-09 09:18 EST",
+  "generated_at": "2026-12-09T14:33:39.834256+00:00",
+  "generated_at_et": "2026-12-09 09:33 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4133,16 +4133,16 @@
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-08T21:00:03.868347+00:00",
+    "last_updated": "2026-12-09T14:30:02.503836+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 1038.6,
+  "positions_handoff_age_min": 3.6,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-09T14:18:31.674832+00:00",
-    "last_pull_ok": "2026-12-09T14:18:31.674832+00:00",
+    "last_poll": "2026-12-09T14:32:34.178880+00:00",
+    "last_pull_ok": "2026-12-09T14:32:34.178880+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
