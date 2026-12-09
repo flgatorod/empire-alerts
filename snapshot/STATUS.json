@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 168.9,
+    "age_min": 183.9,
     "file": "2026-12-09-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-09T10:48:59",
+      "as_of": "2026-12-09T11:04:04",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -575,10 +575,10 @@
       }
     },
     "health": {
-      "account_value": 225515.59,
+      "account_value": 225474.71,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.127343745946788,
+      "cash_reserve_pct": 0.1273668341784318,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -607,7 +607,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 21.1,
+      "vix": 21.2,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3907,7 +3907,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-09T15:49:00.166174+00:00",
+        "as_of": "2026-12-09T16:04:04.573828+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3918,7 +3918,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-09T15:30:02.391146+00:00",
+        "db_mtime": "2026-12-09T16:00:20.828381+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3930,7 +3930,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
-          "last_ok": "2026-12-09T09:46:20",
+          "last_ok": "2026-12-09T11:01:55",
           "streak": 0
         },
         "csp_scan": {
@@ -3941,8 +3941,8 @@
       }
     }
   },
-  "generated_at": "2026-12-09T15:48:59.005126+00:00",
-  "generated_at_et": "2026-12-09 10:48 EST",
+  "generated_at": "2026-12-09T16:04:02.821666+00:00",
+  "generated_at_et": "2026-12-09 11:04 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -3974,7 +3974,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4132,11 +4132,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 5,
+      "count_today": 8,
       "last": [
-        "2026-12-09 09:46:01,585 [empire.flow] WARNING: options_flow(QBTS) chain fetch failed: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-09 09:46:03,457 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD NVDA chain failed: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-09 09:46:11,633 [wheel.signal_engine] WARNING: IV/HV spread calc failed for BAC: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-09 11:00:44,052 [empire.spread_scanners] WARNING: IC scan XLU chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-09 11:01:06,274 [wheel.signal_engine] WARNING: IV/HV spread calc failed for SLB: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-09 11:02:01,162 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD AMGN chain failed: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "shadow-sweep.log": {
@@ -4155,16 +4155,16 @@
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-09T15:30:02.394027+00:00",
+    "last_updated": "2026-12-09T16:00:11.196218+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 19.0,
+  "positions_handoff_age_min": 3.9,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-09T15:48:47.472114+00:00",
-    "last_pull_ok": "2026-12-09T15:48:47.472114+00:00",
+    "last_poll": "2026-12-09T16:02:50.106226+00:00",
+    "last_pull_ok": "2026-12-09T16:02:50.106226+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
