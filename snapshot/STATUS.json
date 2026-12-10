@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 506.2,
+    "age_min": 521.3,
     "file": "2026-12-10-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-10T16:26:20",
+      "as_of": "2026-12-10T16:41:23",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -590,10 +590,10 @@
       }
     },
     "health": {
-      "account_value": 214805.1,
+      "account_value": 214258.11,
       "capital_deployed": 0,
       "cash_available": 287.18,
-      "cash_reserve_pct": 0.13369328754298665,
+      "cash_reserve_pct": 0.13403459967046288,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -3938,7 +3938,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-10T21:26:20.205473+00:00",
+        "as_of": "2026-12-10T21:41:23.727803+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3949,7 +3949,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-10T21:20:03.714764+00:00",
+        "db_mtime": "2026-12-10T21:41:16.120147+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3957,7 +3957,7 @@
     },
     "ops": {
       "audit_chain_ok": true,
-      "last_backup": "2026-12-09",
+      "last_backup": "2026-12-10",
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
@@ -3972,8 +3972,8 @@
       }
     }
   },
-  "generated_at": "2026-12-10T21:26:19.014292+00:00",
-  "generated_at_et": "2026-12-10 16:26 EST",
+  "generated_at": "2026-12-10T21:41:22.789504+00:00",
+  "generated_at_et": "2026-12-10 16:41 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4035,7 +4035,7 @@
     {
       "label": "com.empire.gex-record",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.gitpush",
@@ -4185,11 +4185,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 26.2,
+  "positions_handoff_age_min": 41.3,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-10T21:24:48.343954+00:00",
-    "last_pull_ok": "2026-12-10T21:24:48.343954+00:00",
+    "last_poll": "2026-12-10T21:40:50.942021+00:00",
+    "last_pull_ok": "2026-12-10T21:40:50.942021+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
