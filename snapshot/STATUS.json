@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 241.1,
+    "age_min": 256.2,
     "file": "2026-12-11-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-11T12:01:14",
+      "as_of": "2026-12-11T12:16:18",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -596,10 +596,10 @@
       }
     },
     "health": {
-      "account_value": 213318.75,
+      "account_value": 213794.7,
       "capital_deployed": 0,
       "cash_available": 337.18,
-      "cash_reserve_pct": 0.15806393015147518,
+      "cash_reserve_pct": 0.15771204805357664,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -628,7 +628,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 23.6,
+      "vix": 23.2,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3956,7 +3956,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-11T17:01:14.196639+00:00",
+        "as_of": "2026-12-11T17:16:19.097836+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3990,8 +3990,8 @@
       }
     }
   },
-  "generated_at": "2026-12-11T17:01:12.992521+00:00",
-  "generated_at_et": "2026-12-11 12:01 EST",
+  "generated_at": "2026-12-11T17:16:18.155897+00:00",
+  "generated_at_et": "2026-12-11 12:16 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4209,11 +4209,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 1.1,
+  "positions_handoff_age_min": 16.2,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-11T17:00:12.704708+00:00",
-    "last_pull_ok": "2026-12-11T17:00:12.704708+00:00",
+    "last_poll": "2026-12-11T17:16:15.386010+00:00",
+    "last_pull_ok": "2026-12-11T17:16:15.386010+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
