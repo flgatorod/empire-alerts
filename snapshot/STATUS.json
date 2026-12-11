@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 135.6,
+    "age_min": 150.6,
     "file": "2026-12-11-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-11T10:15:43",
+      "as_of": "2026-12-11T10:30:46",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -593,10 +593,10 @@
       }
     },
     "health": {
-      "account_value": 210196.55,
+      "account_value": 211874.28,
       "capital_deployed": 0,
       "cash_available": 337.18,
-      "cash_reserve_pct": 0.16041176698666082,
+      "cash_reserve_pct": 0.15914154374943482,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -622,11 +622,11 @@
       "open_csps": 0,
       "pct_deployed": 0.0,
       "sector_exposure": {},
-      "term_structure": "backwardation",
+      "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 25.5,
-      "vix_regime": "high",
+      "vix": 24.7,
+      "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
     "kpi": {
@@ -3951,7 +3951,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-11T15:15:43.177560+00:00",
+        "as_of": "2026-12-11T15:30:46.808159+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3962,7 +3962,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-11T15:00:07.879982+00:00",
+        "db_mtime": "2026-12-11T15:30:06.274606+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 9726,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -3985,8 +3985,8 @@
       }
     }
   },
-  "generated_at": "2026-12-11T15:15:41.848639+00:00",
-  "generated_at_et": "2026-12-11 10:15 EST",
+  "generated_at": "2026-12-11T15:30:45.502315+00:00",
+  "generated_at_et": "2026-12-11 10:30 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4198,16 +4198,16 @@
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-11T15:00:07.884905+00:00",
+    "last_updated": "2026-12-11T15:30:06.280818+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 15.6,
+  "positions_handoff_age_min": 0.7,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-11T15:13:55.799526+00:00",
-    "last_pull_ok": "2026-12-11T15:13:55.799526+00:00",
+    "last_poll": "2026-12-11T15:29:58.116671+00:00",
+    "last_pull_ok": "2026-12-11T15:29:58.116671+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
