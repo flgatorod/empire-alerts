@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 317.8,
+    "age_min": 332.8,
     "file": "2026-12-14-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-14T13:17:54",
+      "as_of": "2026-12-14T13:32:58",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -602,7 +602,7 @@
       }
     },
     "health": {
-      "account_value": 211605.04,
+      "account_value": 212274.42,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -634,7 +634,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 24.0,
+      "vix": 23.7,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3978,7 +3978,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-14T18:17:54.651461+00:00",
+        "as_of": "2026-12-14T18:32:58.203305+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3989,7 +3989,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-14T18:00:06.685009+00:00",
+        "db_mtime": "2026-12-14T18:30:08.816119+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 67330,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4001,7 +4001,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
-          "last_ok": "2026-12-14T12:31:31",
+          "last_ok": "2026-12-14T13:31:25",
           "streak": 0
         },
         "csp_scan": {
@@ -4012,8 +4012,8 @@
       }
     }
   },
-  "generated_at": "2026-12-14T18:17:53.677493+00:00",
-  "generated_at_et": "2026-12-14 13:17 EST",
+  "generated_at": "2026-12-14T18:32:56.800287+00:00",
+  "generated_at_et": "2026-12-14 13:32 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4045,7 +4045,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4203,11 +4203,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 4,
+      "count_today": 5,
       "last": [
-        "2026-12-14 12:31:00,972 [wheel.signal_engine] WARNING: IV/HV spread calc failed for VLO: Expecting value: line 3 column 9 (char 22)",
         "2026-12-14 12:31:02,898 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD NVDA chain failed: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-14 12:31:04,967 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD META chain failed: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-14 12:31:04,967 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD META chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-14 13:30:12,078 [wheel.signal_engine] WARNING: IV/HV spread calc failed for XOM: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "shadow-sweep.log": {
@@ -4228,16 +4228,16 @@
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-14T18:00:06.689523+00:00",
+    "last_updated": "2026-12-14T18:30:05.125230+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 17.8,
+  "positions_handoff_age_min": 2.9,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-14T18:16:59.717901+00:00",
-    "last_pull_ok": "2026-12-14T18:16:59.717901+00:00",
+    "last_poll": "2026-12-14T18:31:02.246372+00:00",
+    "last_pull_ok": "2026-12-14T18:31:02.246372+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
