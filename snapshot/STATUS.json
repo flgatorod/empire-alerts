@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 97.7,
+    "age_min": 112.8,
     "file": "2026-12-15-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-15T09:37:48",
+      "as_of": "2026-12-15T09:52:51",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -602,7 +602,7 @@
       }
     },
     "health": {
-      "account_value": 211686.43,
+      "account_value": 211654.35,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -634,7 +634,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 23.6,
+      "vix": 23.9,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3978,7 +3978,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-15T14:37:48.211207+00:00",
+        "as_of": "2026-12-15T14:52:51.427566+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -3989,7 +3989,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-15T14:30:04.867749+00:00",
+        "db_mtime": "2026-12-15T14:50:21.408828+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 67330,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4001,19 +4001,19 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
-          "last_ok": "2026-12-14T16:01:23",
+          "last_ok": "2026-12-15T09:46:14",
           "streak": 0
         },
         "csp_scan": {
           "last_fail": "2026-09-07T16:14:24",
-          "last_ok": "2026-12-14T16:03:49",
+          "last_ok": "2026-12-15T09:48:32",
           "streak": 0
         }
       }
     }
   },
-  "generated_at": "2026-12-15T14:37:46.990000+00:00",
-  "generated_at_et": "2026-12-15 09:37 EST",
+  "generated_at": "2026-12-15T14:52:50.514034+00:00",
+  "generated_at_et": "2026-12-15 09:52 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4201,6 +4201,28 @@
         "2026-12-15 07:01:21,572 [yfinance] ERROR: HTTP Error 404: {\"quoteSummary\":{\"result\":null,\"error\":{\"code\":\"Not Found\",\"description\":\"No fundamentals data found for symbol: XLY\"}}}",
         "2026-12-15 07:01:22,018 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
       ]
+    },
+    "dashboard.log": {
+      "count_today": 8,
+      "last": [
+        "2026-12-15 09:47:01,742 [wheel.signal_engine] WARNING: IV/HV spread calc failed for JNJ: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-15 09:47:08,761 [wheel.signal_engine] WARNING: IV/HV spread calc failed for MO: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-15 09:47:09,499 [wheel.signal_engine] WARNING: IV/HV spread calc failed for PM: Expecting value: line 3 column 9 (char 22)"
+      ]
+    },
+    "shadow-sweep.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-15 09:50:21,409 [position_marks] INFO: shadow sweep 2026-12-15T09:50:01: 59 lifetime(s), 55 priced, 4 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-15 09:50:21,410 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 59 lifetime(s): {'PRICED': 55, 'NO_QUOTE': 4, 'NON_FINITE': 0}; failed=[] missing=[]"
+      ]
+    },
+    "shadow_sweep.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-15 09:50:21,409 [position_marks] INFO: shadow sweep 2026-12-15T09:50:01: 59 lifetime(s), 55 priced, 4 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-15 09:50:21,410 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 59 lifetime(s): {'PRICED': 55, 'NO_QUOTE': 4, 'NON_FINITE': 0}; failed=[] missing=[]"
+      ]
     }
   },
   "positions_handoff": {
@@ -4209,11 +4231,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 7.7,
+  "positions_handoff_age_min": 22.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-15T14:36:30.873365+00:00",
-    "last_pull_ok": "2026-12-15T14:36:30.873365+00:00",
+    "last_poll": "2026-12-15T14:52:33.468402+00:00",
+    "last_pull_ok": "2026-12-15T14:52:33.468402+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
