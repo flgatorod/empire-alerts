@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 329.2,
+    "age_min": 344.3,
     "file": "2026-12-16-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-16T13:29:19",
+      "as_of": "2026-12-16T13:44:23",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,7 +611,7 @@
       }
     },
     "health": {
-      "account_value": 210036.66,
+      "account_value": 211077.19,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -643,7 +643,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 24.1,
+      "vix": 23.8,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3995,7 +3995,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-16T18:29:19.896017+00:00",
+        "as_of": "2026-12-16T18:44:23.321232+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4006,7 +4006,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-16T18:00:02.188893+00:00",
+        "db_mtime": "2026-12-16T18:35:22.433215+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 67330,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4018,19 +4018,19 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
-          "last_ok": "2026-12-16T12:31:20",
+          "last_ok": "2026-12-16T13:31:27",
           "streak": 0
         },
         "csp_scan": {
           "last_fail": "2026-09-07T16:14:24",
-          "last_ok": "2026-12-16T12:34:09",
+          "last_ok": "2026-12-16T13:33:58",
           "streak": 0
         }
       }
     }
   },
-  "generated_at": "2026-12-16T18:29:18.781395+00:00",
-  "generated_at_et": "2026-12-16 13:29 EST",
+  "generated_at": "2026-12-16T18:44:22.298964+00:00",
+  "generated_at_et": "2026-12-16 13:44 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4220,41 +4220,39 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 3,
+      "count_today": 1,
       "last": [
-        "2026-12-16 12:30:15,603 [wheel.signal_engine] WARNING: IV/HV spread calc failed for XOM: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-16 12:30:15,876 [empire.dashboard] ERROR: CC scan RGTI: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-16 12:32:05,654 [wheel.signal_engine] ERROR: Option chain lookup failed for NVDA: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-16 13:31:03,272 [empire.flow] WARNING: options_flow(RXT) chain fetch failed: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 6,
+      "count_today": 8,
       "last": [
-        "2026-12-16 11:05:19,217 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 57, 'NO_QUOTE': 5, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-16 12:35:23,398 [position_marks] INFO: shadow sweep 2026-12-16T12:35:00: 62 lifetime(s), 62 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-16 12:35:23,399 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 62, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-16 12:35:23,399 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 62, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-16 13:35:22,434 [position_marks] INFO: shadow sweep 2026-12-16T13:35:02: 62 lifetime(s), 61 priced, 1 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-16 13:35:22,434 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 61, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 6,
+      "count_today": 8,
       "last": [
-        "2026-12-16 11:05:19,217 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 57, 'NO_QUOTE': 5, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-16 12:35:23,398 [position_marks] INFO: shadow sweep 2026-12-16T12:35:00: 62 lifetime(s), 62 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-16 12:35:23,399 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 62, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-16 12:35:23,399 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 62, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-16 13:35:22,434 [position_marks] INFO: shadow sweep 2026-12-16T13:35:02: 62 lifetime(s), 61 priced, 1 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-16 13:35:22,434 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 62 lifetime(s): {'PRICED': 61, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-16T18:00:02.192511+00:00",
+    "last_updated": "2026-12-16T18:30:02.438546+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 29.3,
+  "positions_handoff_age_min": 14.3,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-16T18:27:20.404576+00:00",
-    "last_pull_ok": "2026-12-16T18:27:20.404576+00:00",
+    "last_poll": "2026-12-16T18:43:25.232133+00:00",
+    "last_pull_ok": "2026-12-16T18:43:25.232133+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
