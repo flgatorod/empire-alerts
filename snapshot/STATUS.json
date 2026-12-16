@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 1407.8,
+    "age_min": 1422.9,
     "file": "2026-12-15-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-16T07:27:53",
+      "as_of": "2026-12-16T07:42:57",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -608,7 +608,7 @@
       }
     },
     "health": {
-      "account_value": 210424.8,
+      "account_value": 211019.71,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -640,7 +640,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 24.4,
+      "vix": 24.3,
       "vix_regime": "elevated",
       "weekly_pnl_pct": 0.0
     },
@@ -3988,7 +3988,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-16T12:27:53.531532+00:00",
+        "as_of": "2026-12-16T12:42:57.156185+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4022,8 +4022,8 @@
       }
     }
   },
-  "generated_at": "2026-12-16T12:27:52.122444+00:00",
-  "generated_at_et": "2026-12-16 07:27 EST",
+  "generated_at": "2026-12-16T12:42:55.791026+00:00",
+  "generated_at_et": "2026-12-16 07:42 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4211,6 +4211,12 @@
         "2026-12-16 07:01:21,670 [yfinance] ERROR: HTTP Error 404: {\"quoteSummary\":{\"result\":null,\"error\":{\"code\":\"Not Found\",\"description\":\"No fundamentals data found for symbol: XLY\"}}}",
         "2026-12-16 07:01:22,296 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
       ]
+    },
+    "dashboard.log": {
+      "count_today": 1,
+      "last": [
+        "2026-12-16 07:32:45,111 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: ReadTimeout: HTTPSConnectionPool(host='api.schwabapi.com', port=443): Read timed out. (read timeout=10)"
+      ]
     }
   },
   "positions_handoff": {
@@ -4219,11 +4225,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 927.8,
+  "positions_handoff_age_min": 942.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-16T12:26:17.384524+00:00",
-    "last_pull_ok": "2026-12-16T12:26:17.384524+00:00",
+    "last_poll": "2026-12-16T12:42:20.034621+00:00",
+    "last_pull_ok": "2026-12-16T12:42:20.034621+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
