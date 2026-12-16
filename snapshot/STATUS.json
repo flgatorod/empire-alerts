@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 524.9,
+    "age_min": 540.0,
     "file": "2026-12-16-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-16T16:45:04",
+      "as_of": "2026-12-16T17:00:10",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,7 +611,7 @@
       }
     },
     "health": {
-      "account_value": 213451.35,
+      "account_value": 213406.72,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -3997,7 +3997,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-16T21:45:04.831012+00:00",
+        "as_of": "2026-12-16T22:00:10.189408+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4031,8 +4031,8 @@
       }
     }
   },
-  "generated_at": "2026-12-16T21:45:03.830178+00:00",
-  "generated_at_et": "2026-12-16 16:45 EST",
+  "generated_at": "2026-12-16T22:00:07.174500+00:00",
+  "generated_at_et": "2026-12-16 17:00 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4244,11 +4244,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 45.0,
+  "positions_handoff_age_min": 60.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-16T21:44:06.347664+00:00",
-    "last_pull_ok": "2026-12-16T21:44:06.347664+00:00",
+    "last_poll": "2026-12-16T22:00:08.952858+00:00",
+    "last_pull_ok": "2026-12-16T22:00:08.952858+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
