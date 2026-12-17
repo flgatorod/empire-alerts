@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 781.0,
+    "age_min": 796.0,
     "file": "2026-12-16-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-16T21:01:05",
+      "as_of": "2026-12-16T21:16:09",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,7 +611,7 @@
       }
     },
     "health": {
-      "account_value": 215344.63,
+      "account_value": 215794.93,
       "capital_deployed": 0,
       "cash_available": 0.0,
       "cash_reserve_pct": 0.0,
@@ -3997,7 +3997,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-17T02:01:05.964915+00:00",
+        "as_of": "2026-12-17T02:16:09.136515+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4031,8 +4031,8 @@
       }
     }
   },
-  "generated_at": "2026-12-17T02:01:04.783386+00:00",
-  "generated_at_et": "2026-12-16 21:01 EST",
+  "generated_at": "2026-12-17T02:16:08.272319+00:00",
+  "generated_at_et": "2026-12-16 21:16 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4244,11 +4244,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 301.0,
+  "positions_handoff_age_min": 316.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-17T02:00:49.216465+00:00",
-    "last_pull_ok": "2026-12-17T02:00:49.216465+00:00",
+    "last_poll": "2026-12-17T02:14:51.510212+00:00",
+    "last_pull_ok": "2026-12-17T02:14:51.510212+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
