@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 500.6,
+    "age_min": 515.6,
     "file": "2026-12-17-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-17T16:20:40",
+      "as_of": "2026-12-17T16:35:43",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,10 +611,10 @@
       }
     },
     "health": {
-      "account_value": 223588.75,
+      "account_value": 223480.25,
       "capital_deployed": 0,
       "cash_available": 398.86,
-      "cash_reserve_pct": 0.17839001291433493,
+      "cash_reserve_pct": 0.17847662153590754,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4003,7 +4003,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-17T21:20:40.402504+00:00",
+        "as_of": "2026-12-17T21:35:43.912886+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4014,7 +4014,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-17T21:20:01.266150+00:00",
+        "db_mtime": "2026-12-17T21:35:14.614415+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 67330,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4022,7 +4022,7 @@
     },
     "ops": {
       "audit_chain_ok": true,
-      "last_backup": "2026-12-16",
+      "last_backup": "2026-12-17",
       "scans": {
         "cc_scan": {
           "last_fail": "2026-11-23T09:45:29",
@@ -4037,8 +4037,8 @@
       }
     }
   },
-  "generated_at": "2026-12-17T21:20:39.439935+00:00",
-  "generated_at_et": "2026-12-17 16:20 EST",
+  "generated_at": "2026-12-17T21:35:42.731207+00:00",
+  "generated_at_et": "2026-12-17 16:35 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4228,7 +4228,7 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 8,
+      "count_today": 7,
       "last": [
         "2026-12-17 15:45:07,829 [empire.spread_scanners] WARNING: IC scan IWM chain failed: Expecting value: line 3 column 9 (char 22)",
         "2026-12-17 15:45:15,284 [empire.spread_scanners] WARNING: IC scan XLI chain failed: Expecting value: line 3 column 9 (char 22)",
@@ -4258,11 +4258,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 20.6,
+  "positions_handoff_age_min": 35.7,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-17T21:20:04.418964+00:00",
-    "last_pull_ok": "2026-12-17T21:20:04.418964+00:00",
+    "last_poll": "2026-12-17T21:34:06.881288+00:00",
+    "last_pull_ok": "2026-12-17T21:34:06.881288+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
