@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 491.7,
+    "age_min": 506.7,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-18T16:11:47",
+      "as_of": "2026-12-18T16:26:50",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,10 +611,10 @@
       }
     },
     "health": {
-      "account_value": 229637.47,
+      "account_value": 229627.18,
       "capital_deployed": 0,
       "cash_available": 448.86,
-      "cash_reserve_pct": 0.19546461646699037,
+      "cash_reserve_pct": 0.19547337558210662,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -643,7 +643,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 17.3,
+      "vix": 17.4,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4025,7 +4025,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-18T21:11:47.258184+00:00",
+        "as_of": "2026-12-18T21:26:50.706359+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4036,7 +4036,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-18T21:05:22.644674+00:00",
+        "db_mtime": "2026-12-18T21:26:31.973653+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 67330,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4059,8 +4059,8 @@
       }
     }
   },
-  "generated_at": "2026-12-18T21:11:45.710929+00:00",
-  "generated_at_et": "2026-12-18 16:11 EST",
+  "generated_at": "2026-12-18T21:26:49.459647+00:00",
+  "generated_at_et": "2026-12-18 16:26 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4250,7 +4250,7 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 11,
+      "count_today": 10,
       "last": [
         "2026-12-18 15:45:20,640 [empire.dashboard] ERROR: CC scan UFOX: Expecting value: line 3 column 9 (char 22)",
         "2026-12-18 15:45:30,662 [empire.spread_scanners] WARNING: IC scan IBIT chain failed: Expecting value: line 3 column 9 (char 22)",
@@ -4280,11 +4280,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 11.7,
+  "positions_handoff_age_min": 26.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-18T21:10:10.798815+00:00",
-    "last_pull_ok": "2026-12-18T21:10:10.798815+00:00",
+    "last_poll": "2026-12-18T21:26:13.321454+00:00",
+    "last_pull_ok": "2026-12-18T21:26:13.321454+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
