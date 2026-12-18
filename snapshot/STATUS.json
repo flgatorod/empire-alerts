@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 341.0,
+    "age_min": 356.1,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-18T13:41:08",
+      "as_of": "2026-12-18T13:56:12",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,10 +611,10 @@
       }
     },
     "health": {
-      "account_value": 229064.04,
+      "account_value": 229006.98,
       "capital_deployed": 0,
       "cash_available": 448.86,
-      "cash_reserve_pct": 0.1959539349781834,
+      "cash_reserve_pct": 0.1960027593918753,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -643,7 +643,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 18.1,
+      "vix": 17.9,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4025,7 +4025,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-18T18:41:08.487877+00:00",
+        "as_of": "2026-12-18T18:56:12.291821+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4059,8 +4059,8 @@
       }
     }
   },
-  "generated_at": "2026-12-18T18:41:06.351893+00:00",
-  "generated_at_et": "2026-12-18 13:41 EST",
+  "generated_at": "2026-12-18T18:56:10.702800+00:00",
+  "generated_at_et": "2026-12-18 13:56 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4250,7 +4250,7 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 15,
+      "count_today": 12,
       "last": [
         "2026-12-18 13:30:19,278 [empire.spread_scanners] WARNING: IC scan XLP chain failed: Expecting value: line 3 column 9 (char 22)",
         "2026-12-18 13:30:20,250 [empire.spread_scanners] WARNING: IC scan XLU chain failed: Expecting value: line 3 column 9 (char 22)",
@@ -4280,11 +4280,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 11.1,
+  "positions_handoff_age_min": 26.2,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-18T18:39:45.143047+00:00",
-    "last_pull_ok": "2026-12-18T18:39:45.143047+00:00",
+    "last_poll": "2026-12-18T18:55:47.893086+00:00",
+    "last_pull_ok": "2026-12-18T18:55:47.893086+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
