@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 401.3,
+    "age_min": 416.4,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-18T14:41:24",
+      "as_of": "2026-12-18T14:56:28",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,10 +611,10 @@
       }
     },
     "health": {
-      "account_value": 228770.65,
+      "account_value": 228927.28,
       "capital_deployed": 0,
       "cash_available": 448.86,
-      "cash_reserve_pct": 0.1962052387401968,
+      "cash_reserve_pct": 0.19607099686852525,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -643,7 +643,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 17.7,
+      "vix": 17.4,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4025,7 +4025,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-18T19:41:25.084294+00:00",
+        "as_of": "2026-12-18T19:56:28.275967+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4059,8 +4059,8 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:41:23.445819+00:00",
-  "generated_at_et": "2026-12-18 14:41 EST",
+  "generated_at": "2026-12-18T19:56:27.238626+00:00",
+  "generated_at_et": "2026-12-18 14:56 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4280,15 +4280,15 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 11.3,
+  "positions_handoff_age_min": 26.4,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-18T19:39:55.522594+00:00",
-    "last_pull_ok": "2026-12-18T19:39:55.522594+00:00",
+    "last_poll": "2026-12-18T19:55:58.236002+00:00",
+    "last_pull_ok": "2026-12-18T19:53:57.903799+00:00",
     "pending": 0,
-    "pull_error": "",
-    "pull_failures": 0,
-    "pull_ok": true,
+    "pull_error": "fatal: unable to access 'https://github.com/flgatorod/empire-alerts.git/': Failed to connect to github.com port 443 after 14 ms: Couldn't connect to server",
+    "pull_failures": 1,
+    "pull_ok": false,
     "rejected_this_run": 0,
     "sent_this_run": 0,
     "sent_today": 0
