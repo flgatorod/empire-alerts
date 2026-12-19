@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 824.0,
+    "age_min": 839.0,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-18T21:44:05",
+      "as_of": "2026-12-18T21:59:08",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4025,7 +4025,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-19T02:44:05.565348+00:00",
+        "as_of": "2026-12-19T02:59:08.820527+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4059,8 +4059,8 @@
       }
     }
   },
-  "generated_at": "2026-12-19T02:44:03.957324+00:00",
-  "generated_at_et": "2026-12-18 21:44 EST",
+  "generated_at": "2026-12-19T02:59:07.820043+00:00",
+  "generated_at_et": "2026-12-18 21:59 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4280,11 +4280,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 344.0,
+  "positions_handoff_age_min": 359.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-19T02:43:08.040307+00:00",
-    "last_pull_ok": "2026-12-19T02:43:08.040307+00:00",
+    "last_poll": "2026-12-19T02:57:10.528241+00:00",
+    "last_pull_ok": "2026-12-19T02:57:10.528241+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
