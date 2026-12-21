@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 4272.4,
+    "age_min": 4287.4,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-21T07:12:29",
+      "as_of": "2026-12-21T07:27:32",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4017,7 +4017,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-21T12:12:29.940008+00:00",
+        "as_of": "2026-12-21T12:27:32.544120+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4051,8 +4051,8 @@
       }
     }
   },
-  "generated_at": "2026-12-21T12:12:29.344000+00:00",
-  "generated_at_et": "2026-12-21 07:12 EST",
+  "generated_at": "2026-12-21T12:27:31.996436+00:00",
+  "generated_at_et": "2026-12-21 07:27 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4242,11 +4242,19 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 117,
+      "count_today": 121,
       "last": [
-        "2026-12-21 07:12:29,592 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
-        "2026-12-21 07:12:29,596 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
-        "2026-12-21 07:12:29,751 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-21 07:27:32,217 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
+        "2026-12-21 07:27:32,222 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
+        "2026-12-21 07:27:32,366 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
+      ]
+    },
+    "regime-monitor.log": {
+      "count_today": 6,
+      "last": [
+        "2026-12-21 07:15:02,405 [empire.regime_monitor] WARNING: Schwab SPX fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 07:15:02,405 [wheel.scanner] ERROR: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 07:15:02,405 [empire.regime_monitor] WARNING: SPY fallback fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively."
       ]
     },
     "regime-sync.log": {
@@ -4258,11 +4266,11 @@
       ]
     },
     "regime.log": {
-      "count_today": 6,
+      "count_today": 12,
       "last": [
-        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: Schwab SPX fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
-        "2026-12-21 02:12:51,204 [wheel.scanner] ERROR: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
-        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: SPY fallback fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively."
+        "2026-12-21 07:15:02,405 [empire.regime_monitor] WARNING: Schwab SPX fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 07:15:02,405 [wheel.scanner] ERROR: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 07:15:02,405 [empire.regime_monitor] WARNING: SPY fallback fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively."
       ]
     }
   },
@@ -4272,11 +4280,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 3792.4,
+  "positions_handoff_age_min": 3807.5,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-21T12:11:54.034484+00:00",
-    "last_pull_ok": "2026-12-21T12:11:54.034484+00:00",
+    "last_poll": "2026-12-21T12:25:56.440155+00:00",
+    "last_pull_ok": "2026-12-21T12:25:56.440155+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
