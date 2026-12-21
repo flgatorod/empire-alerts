@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 3971.4,
+    "age_min": 3986.5,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-21T02:11:31",
+      "as_of": "2026-12-21T02:26:34",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4017,7 +4017,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-21T07:11:31.861137+00:00",
+        "as_of": "2026-12-21T07:26:34.720774+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4051,8 +4051,8 @@
       }
     }
   },
-  "generated_at": "2026-12-21T07:11:31.327012+00:00",
-  "generated_at_et": "2026-12-21 02:11 EST",
+  "generated_at": "2026-12-21T07:26:34.227243+00:00",
+  "generated_at_et": "2026-12-21 02:26 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4234,11 +4234,27 @@
   ],
   "log_flags_today": {
     "dashboard.log": {
-      "count_today": 35,
+      "count_today": 41,
       "last": [
-        "2026-12-21 02:11:31,561 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
-        "2026-12-21 02:11:31,565 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
-        "2026-12-21 02:11:31,675 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-21 02:26:34,429 [wheel.scanner] ERROR: LIVE-ACCOUNT ALERT UNDELIVERED (quiet_hours) \u2014 intended: EMPIRE LIVE ACCOUNT NOT AVAILABLE \u2014 10 consecutive Schwab balance fetches failed (Schwab returned dict, expected a list of accounts (['errors'])). Health, account value and the real-money reserve ",
+        "2026-12-21 02:26:34,431 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
+        "2026-12-21 02:26:34,545 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
+      ]
+    },
+    "regime-sync.log": {
+      "count_today": 6,
+      "last": [
+        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: Schwab SPX fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 02:12:51,204 [wheel.scanner] ERROR: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: SPY fallback fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively."
+      ]
+    },
+    "regime.log": {
+      "count_today": 6,
+      "last": [
+        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: Schwab SPX fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 02:12:51,204 [wheel.scanner] ERROR: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively.",
+        "2026-12-21 02:12:51,204 [empire.regime_monitor] WARNING: SPY fallback fetch failed: EMPIRE ALL AUTH: Schwab refresh token EXPIRED (7d old, limit 7d). Broker jobs are paused until you run scheduled/reauth.py interactively."
       ]
     }
   },
@@ -4248,11 +4264,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 3491.4,
+  "positions_handoff_age_min": 3506.5,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-21T07:11:01.787601+00:00",
-    "last_pull_ok": "2026-12-21T07:11:01.787601+00:00",
+    "last_poll": "2026-12-21T07:25:04.181292+00:00",
+    "last_pull_ok": "2026-12-21T07:25:04.181292+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
