@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 454.9,
+    "age_min": 470.0,
     "file": "2026-12-22-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-22T15:34:58",
+      "as_of": "2026-12-22T15:50:06",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 227728.41,
+      "account_value": 227830.01,
       "capital_deployed": 0,
       "cash_available": 452.54,
-      "cash_reserve_pct": 0.19871916727473748,
+      "cash_reserve_pct": 0.1986305491537309,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4042,7 +4042,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-22T20:34:58.649204+00:00",
+        "as_of": "2026-12-22T20:50:06.686040+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4053,7 +4053,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-22T20:30:05.076046+00:00",
+        "db_mtime": "2026-12-22T20:45:10.838145+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4065,7 +4065,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-22T14:33:03",
+          "last_ok": "2026-12-22T15:48:32",
           "streak": 0
         },
         "csp_scan": {
@@ -4076,8 +4076,8 @@
       }
     }
   },
-  "generated_at": "2026-12-22T20:34:55.665233+00:00",
-  "generated_at_et": "2026-12-22 15:34 EST",
+  "generated_at": "2026-12-22T20:50:00.825697+00:00",
+  "generated_at_et": "2026-12-22 15:50 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4109,7 +4109,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4214,7 +4214,7 @@
     {
       "label": "com.empire.spread-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.token-check",
@@ -4275,11 +4275,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 12,
+      "count_today": 13,
       "last": [
-        "2026-12-22 14:31:02,363 [empire.spread_scanners] WARNING: IC scan TLT chain failed: Expecting value: line 3 column 9 (char 22)",
         "2026-12-22 14:32:03,051 [wheel.signal_engine] WARNING: IV/HV spread calc failed for VLO: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-22 14:38:04,004 [wheel.signal_engine] WARNING: IV/HV spread calc failed for SLB: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-22 14:38:04,004 [wheel.signal_engine] WARNING: IV/HV spread calc failed for SLB: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-22 15:46:00,847 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "shadow-sweep.log": {
@@ -4305,11 +4305,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 4.9,
+  "positions_handoff_age_min": 20.0,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-22T20:33:58.695765+00:00",
-    "last_pull_ok": "2026-12-22T20:33:58.695765+00:00",
+    "last_poll": "2026-12-22T20:50:05.134568+00:00",
+    "last_pull_ok": "2026-12-22T20:50:05.134568+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
