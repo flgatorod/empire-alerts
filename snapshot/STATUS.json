@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 5085.0,
+    "age_min": 5100.1,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-21T20:45:08",
+      "as_of": "2026-12-21T21:00:11",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4029,7 +4029,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-22T01:45:08.766572+00:00",
+        "as_of": "2026-12-22T02:00:11.482299+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4063,8 +4063,8 @@
       }
     }
   },
-  "generated_at": "2026-12-22T01:45:08.142135+00:00",
-  "generated_at_et": "2026-12-21 20:45 EST",
+  "generated_at": "2026-12-22T02:00:10.853557+00:00",
+  "generated_at_et": "2026-12-21 21:00 EST",
   "kill_switch_flag_present": true,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4287,11 +4287,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 211,
+      "count_today": 208,
       "last": [
-        "2026-12-21 20:45:08,424 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
-        "2026-12-21 20:45:08,429 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
-        "2026-12-21 20:45:08,578 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-21 21:00:11,140 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
+        "2026-12-21 21:00:11,144 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
+        "2026-12-21 21:00:11,291 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "eod.log": {
@@ -4437,11 +4437,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 4605.1,
+  "positions_handoff_age_min": 4620.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-22T01:44:17.629395+00:00",
-    "last_pull_ok": "2026-12-22T01:44:17.629395+00:00",
+    "last_poll": "2026-12-22T01:58:19.910515+00:00",
+    "last_pull_ok": "2026-12-22T01:58:19.910515+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
