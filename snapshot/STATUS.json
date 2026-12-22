@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 5401.1,
+    "age_min": 5416.2,
     "file": "2026-12-18-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-22T02:01:12",
+      "as_of": "2026-12-22T02:16:16",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -611,10 +611,10 @@
       }
     },
     "health": {
-      "account_value": 227302.8,
+      "account_value": 227004.98,
       "capital_deployed": 0,
       "cash_available": 448.86,
-      "cash_reserve_pct": 0.19747227046917154,
+      "cash_reserve_pct": 0.19773134492467961,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4025,7 +4025,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-22T07:01:13.030294+00:00",
+        "as_of": "2026-12-22T07:16:16.636031+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4059,8 +4059,8 @@
       }
     }
   },
-  "generated_at": "2026-12-22T07:01:11.898759+00:00",
-  "generated_at_et": "2026-12-22 02:01 EST",
+  "generated_at": "2026-12-22T07:16:15.486503+00:00",
+  "generated_at_et": "2026-12-22 02:16 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4240,27 +4240,18 @@
       "running": false
     }
   ],
-  "log_flags_today": {
-    "dashboard.log": {
-      "count_today": 4,
-      "last": [
-        "2026-12-22 00:00:45,323 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: Schwab returned dict, expected a list of accounts (['errors'])",
-        "2026-12-22 00:00:45,327 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction).",
-        "2026-12-22 00:00:45,584 [wheel.signal_engine] ERROR: Failed to fetch VIX: Expecting value: line 3 column 9 (char 22)"
-      ]
-    }
-  },
+  "log_flags_today": {},
   "positions_handoff": {
     "last_updated": "2026-12-18T21:00:05.442620+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 4921.1,
+  "positions_handoff_age_min": 4936.2,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-22T06:59:15.373130+00:00",
-    "last_pull_ok": "2026-12-22T06:59:15.373130+00:00",
+    "last_poll": "2026-12-22T07:15:18.114220+00:00",
+    "last_pull_ok": "2026-12-22T07:15:18.114220+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
