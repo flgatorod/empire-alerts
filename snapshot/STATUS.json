@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 479.0,
+    "age_min": 494.1,
     "file": "2026-12-23-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-23T15:59:08",
+      "as_of": "2026-12-23T16:14:18",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 231190.3,
+      "account_value": 231114.99,
       "capital_deployed": 0,
       "cash_available": 482.65,
-      "cash_reserve_pct": 0.20876740935930269,
+      "cash_reserve_pct": 0.20883543728600207,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 15.8,
+      "vix": 15.7,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4060,7 +4060,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-23T20:59:08.610783+00:00",
+        "as_of": "2026-12-23T21:14:18.600615+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4071,7 +4071,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-23T20:45:10.715078+00:00",
+        "db_mtime": "2026-12-23T21:05:18.293499+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4087,15 +4087,15 @@
           "streak": 0
         },
         "csp_scan": {
-          "last_fail": "2026-12-23T14:44:10",
+          "last_fail": "2026-12-23T15:59:10",
           "last_ok": "2026-12-22T13:33:21",
-          "streak": 7
+          "streak": 8
         }
       }
     }
   },
-  "generated_at": "2026-12-23T20:59:02.092541+00:00",
-  "generated_at_et": "2026-12-23 15:59 EST",
+  "generated_at": "2026-12-23T21:14:15.130672+00:00",
+  "generated_at_et": "2026-12-23 16:14 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4127,7 +4127,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4285,15 +4285,15 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 16,
+      "count_today": 18,
       "last": [
-        "2026-12-23 14:44:10,851 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 2/2): timed out",
-        "2026-12-23 14:44:10,856 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out",
-        "2026-12-23 15:52:10,735 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
+        "2026-12-23 15:52:10,735 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out",
+        "2026-12-23 15:59:10,747 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 2/2): timed out",
+        "2026-12-23 15:59:10,752 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
       ]
     },
     "dashboard.log": {
-      "count_today": 10,
+      "count_today": 5,
       "last": [
         "2026-12-23 14:46:02,616 [wheel.signal_engine] WARNING: IV/HV spread calc failed for TMUS: Expecting value: line 3 column 9 (char 22)",
         "2026-12-23 15:50:00,591 [wheel.signal_engine] ERROR: Option chain lookup failed for AAPL: Expecting value: line 3 column 9 (char 22)",
@@ -4301,33 +4301,33 @@
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 10,
+      "count_today": 12,
       "last": [
-        "2026-12-23 13:35:32,619 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-23 14:35:37,715 [position_marks] INFO: shadow sweep 2026-12-23T14:35:06: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-23 14:35:37,716 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-23 14:35:37,716 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-23 16:05:18,294 [position_marks] INFO: shadow sweep 2026-12-23T16:05:04: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-23 16:05:18,294 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 10,
+      "count_today": 12,
       "last": [
-        "2026-12-23 13:35:32,619 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-23 14:35:37,715 [position_marks] INFO: shadow sweep 2026-12-23T14:35:06: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-23 14:35:37,716 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-23 14:35:37,716 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-23 16:05:18,294 [position_marks] INFO: shadow sweep 2026-12-23T16:05:04: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-23 16:05:18,294 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-23T20:30:07.655223+00:00",
+    "last_updated": "2026-12-23T21:00:07.936183+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 29.0,
+  "positions_handoff_age_min": 14.2,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-23T20:57:28.432803+00:00",
-    "last_pull_ok": "2026-12-23T20:57:28.432803+00:00",
+    "last_poll": "2026-12-23T21:13:32.797025+00:00",
+    "last_pull_ok": "2026-12-23T21:13:32.797025+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
