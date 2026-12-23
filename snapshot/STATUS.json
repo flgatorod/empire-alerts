@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 267.4,
+    "age_min": 282.6,
     "file": "2026-12-23-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-23T12:27:34",
+      "as_of": "2026-12-23T12:42:44",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -156,9 +156,9 @@
           "gap": null,
           "key": "1a",
           "met": true,
-          "n": 212,
+          "n": 214,
           "name": "qualifying trades",
-          "observed": 212,
+          "observed": 214,
           "required": ">=25",
           "status": "PASS"
         },
@@ -177,9 +177,9 @@
           "gap": null,
           "key": "2a",
           "met": true,
-          "n": 138,
+          "n": 139,
           "name": "qualifying CSPs",
-          "observed": 138,
+          "observed": 139,
           "required": ">=10",
           "status": "PASS"
         },
@@ -199,12 +199,12 @@
           "gap": null,
           "key": "3",
           "met": true,
-          "n": 212,
+          "n": 214,
           "name": "cohort holistic net P&L",
-          "observed": 8365.0,
+          "observed": 8373.0,
           "required": ">0",
           "status": "PASS",
-          "top2_contribution_pct": 114.0
+          "top2_contribution_pct": 113.9
         },
         {
           "by_reason": {
@@ -249,11 +249,11 @@
             "2026-11",
             "2026-12"
           ],
-          "n": 212,
+          "n": 214,
           "name": "cohort span",
           "observed": 5,
           "required": ">=2 entry-month buckets",
-          "span_days": 137,
+          "span_days": 141,
           "status": "PASS"
         }
       ],
@@ -302,34 +302,34 @@
         "assigned_rows": 0,
         "backfilled_rows": 0,
         "by_option_type": {
-          "CC": 77,
-          "CSP": 140
+          "CC": 78,
+          "CSP": 141
         },
         "by_tier": {
           "tier_1": 95,
-          "tier_2": 66,
-          "tier_3": 41,
+          "tier_2": 67,
+          "tier_3": 42,
           "untiered": 15
         },
         "cc_net_basis": {
-          "expectancy": 39.94,
+          "expectancy": 39.61,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 217,
-          "total_pnl": 8667.0,
-          "win_rate_pct": 58.1,
-          "wins": 126
+          "rows_computable": 219,
+          "total_pnl": 8675.0,
+          "win_rate_pct": 58.0,
+          "wins": 127
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
         "dark_window_managed_exits": 0,
         "date_range": [
           "2026-08-03",
-          "2026-12-18"
+          "2026-12-22"
         ],
-        "expectancy": -12.98,
+        "expectancy": -12.37,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
-        "losses": 91,
+        "losses": 92,
         "managed_exits": 78,
         "managed_exits_net_positive": 28,
         "managed_loss_ids": [
@@ -386,20 +386,20 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 217,
-        "net_pnl": 8667.0,
+        "net_computable_rows": 219,
+        "net_pnl": 8675.0,
         "note": "PRE-SYMMETRIZATION population: cohort rows INCLUDING the dark-window-stamped ones. Retained so the 2026-09-17 symmetrization ruling's impact is auditable from the payload; the gate counts `strict`, never this.",
-        "profit_factor": 0.69,
-        "qualifying": 217,
+        "profit_factor": 0.7,
+        "qualifying": 219,
         "qualifying_target": 25,
-        "settled_rows": 217,
-        "total_pnl_book": -2817.0,
+        "settled_rows": 219,
+        "total_pnl_book": -2710.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 64.1,
-        "win_rate_pct": 58.1,
-        "wins": 126,
-        "wins_book_option_leg": 139
+        "win_rate_book_pct": 64.4,
+        "win_rate_pct": 58.0,
+        "wins": 127,
+        "wins_book_option_leg": 141
       },
       "policy_corrected": {
         "assigned_ids": [],
@@ -408,34 +408,34 @@
         "assigned_rows": 0,
         "backfilled_rows": 0,
         "by_option_type": {
-          "CC": 74,
-          "CSP": 138
+          "CC": 75,
+          "CSP": 139
         },
         "by_tier": {
           "tier_1": 93,
-          "tier_2": 66,
-          "tier_3": 39,
+          "tier_2": 67,
+          "tier_3": 40,
           "untiered": 14
         },
         "cc_net_basis": {
-          "expectancy": 39.46,
+          "expectancy": 39.13,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 212,
-          "total_pnl": 8365.0,
-          "win_rate_pct": 57.1,
-          "wins": 121
+          "rows_computable": 214,
+          "total_pnl": 8373.0,
+          "win_rate_pct": 57.0,
+          "wins": 122
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
         "dark_window_managed_exits": 0,
         "date_range": [
           "2026-08-03",
-          "2026-12-18"
+          "2026-12-22"
         ],
-        "expectancy": -14.33,
+        "expectancy": -13.7,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
-        "losses": 91,
+        "losses": 92,
         "managed_exits": 78,
         "managed_exits_net_positive": 28,
         "managed_loss_ids": [
@@ -492,20 +492,20 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 212,
-        "net_pnl": 8365.0,
+        "net_computable_rows": 214,
+        "net_pnl": 8373.0,
         "note": "strict set re-filtered by CURRENT policy \u2014 rme predicate v2.1: G3 delta band 0.20-0.30, score/tier terms removed (owner ruling 2026-08-13). Rows without a recorded entry delta are excluded (fail closed); historical pause windows not reconstructed.",
-        "profit_factor": 0.67,
-        "qualifying": 212,
+        "profit_factor": 0.68,
+        "qualifying": 214,
         "qualifying_target": 25,
-        "settled_rows": 212,
-        "total_pnl_book": -3039.0,
+        "settled_rows": 214,
+        "total_pnl_book": -2932.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 63.2,
-        "win_rate_pct": 57.1,
-        "wins": 121,
-        "wins_book_option_leg": 134
+        "win_rate_book_pct": 63.6,
+        "win_rate_pct": 57.0,
+        "wins": 122,
+        "wins_book_option_leg": 136
       },
       "strict": {
         "assigned_ids": [],
@@ -514,34 +514,34 @@
         "assigned_rows": 0,
         "backfilled_rows": 0,
         "by_option_type": {
-          "CC": 74,
-          "CSP": 138
+          "CC": 75,
+          "CSP": 139
         },
         "by_tier": {
           "tier_1": 93,
-          "tier_2": 66,
-          "tier_3": 39,
+          "tier_2": 67,
+          "tier_3": 40,
           "untiered": 14
         },
         "cc_net_basis": {
-          "expectancy": 39.46,
+          "expectancy": 39.13,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 212,
-          "total_pnl": 8365.0,
-          "win_rate_pct": 57.1,
-          "wins": 121
+          "rows_computable": 214,
+          "total_pnl": 8373.0,
+          "win_rate_pct": 57.0,
+          "wins": 122
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
         "dark_window_managed_exits": 0,
         "date_range": [
           "2026-08-03",
-          "2026-12-18"
+          "2026-12-22"
         ],
-        "expectancy": -14.33,
+        "expectancy": -13.7,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
-        "losses": 91,
+        "losses": 92,
         "managed_exits": 78,
         "managed_exits_net_positive": 28,
         "managed_loss_ids": [
@@ -598,26 +598,26 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 212,
-        "net_pnl": 8365.0,
-        "profit_factor": 0.67,
-        "qualifying": 212,
+        "net_computable_rows": 214,
+        "net_pnl": 8373.0,
+        "profit_factor": 0.68,
+        "qualifying": 214,
         "qualifying_target": 25,
-        "settled_rows": 212,
-        "total_pnl_book": -3039.0,
+        "settled_rows": 214,
+        "total_pnl_book": -2932.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 63.2,
-        "win_rate_pct": 57.1,
-        "wins": 121,
-        "wins_book_option_leg": 134
+        "win_rate_book_pct": 63.6,
+        "win_rate_pct": 57.0,
+        "wins": 122,
+        "wins_book_option_leg": 136
       }
     },
     "health": {
-      "account_value": 228911.18,
+      "account_value": 229415.88,
       "capital_deployed": 0,
       "cash_available": 459.81,
-      "cash_reserve_pct": 0.20086830184528343,
+      "cash_reserve_pct": 0.20042640465864872,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 16.2,
+      "vix": 16.1,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -1655,9 +1655,9 @@
           "CC": {
             "bases": {
               "book": {
-                "annualized_yield": -0.3935557055247432,
+                "annualized_yield": -0.3912189652343306,
                 "avg_loss": -156.72222222222223,
-                "avg_win": 45.857142857142854,
+                "avg_win": 45.35087719298246,
                 "basis": "book",
                 "bootstrap": {
                   "blocks": [
@@ -1683,23 +1683,23 @@
                     "2026-W52"
                   ],
                   "expectancy_ci": {
-                    "hi": 13.718438192904621,
-                    "lo": -76.72244623655915,
-                    "mean": -32.680296163572486,
+                    "hi": 13.78959349593495,
+                    "lo": -75.9716047008547,
+                    "mean": -32.156046623234964,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 7.1357789037190384,
-                    "lo": 1.504793779931602,
-                    "mean": 3.7912503838115494,
+                    "hi": 7.209886036724386,
+                    "lo": 1.5232156864581263,
+                    "mean": 3.82951853497954,
                     "n_rep": 10000
                   },
                   "n_blocks": 20,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.7721518987341772,
-                    "lo": 0.47058823529411764,
-                    "mean": 0.6123432822548208,
+                    "hi": 0.7761194029850746,
+                    "lo": 0.47540983606557374,
+                    "mean": 0.6164917732322865,
                     "n_rep": 10000
                   }
                 },
@@ -1707,7 +1707,7 @@
                 "collateral_modelled": true,
                 "concentration": {
                   "badge": true,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = 60.0% (#paper_trades:188, #paper_trades:198, #paper_trades:123)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = 60.4% (#paper_trades:188, #paper_trades:198, #paper_trades:123)",
                   "ids": [
                     "paper_trades:188",
                     "paper_trades:198",
@@ -1721,30 +1721,30 @@
                     "DELL",
                     "DELL"
                   ],
-                  "top1": 0.4525048796356539,
-                  "top3": 0.6001951854261548
+                  "top1": 0.455021262675826,
+                  "top3": 0.6035328753680078
                 },
                 "ex_top_contributors": {
-                  "expectancy": -13.808988764044944,
+                  "expectancy": -13.466666666666667,
                   "ids": [
                     "paper_trades:188",
                     "paper_trades:198",
                     "paper_trades:123"
                   ],
-                  "n_remaining": 89,
+                  "n_remaining": 90,
                   "state": "OK",
                   "tickers": [
                     "DELL",
                     "DELL",
                     "DELL"
                   ],
-                  "value": -1229.0
+                  "value": -1212.0
                 },
-                "expectancy": -33.41304347826087,
+                "expectancy": -32.87096774193548,
                 "expectancy_ci": {
-                  "hi": 13.718438192904621,
-                  "lo": -76.72244623655915,
-                  "mean": -32.680296163572486,
+                  "hi": 13.78959349593495,
+                  "lo": -75.9716047008547,
+                  "mean": -32.156046623234964,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -1845,14 +1845,15 @@
                   "paper_trades:358",
                   "paper_trades:364",
                   "paper_trades:365",
-                  "paper_trades:379"
+                  "paper_trades:379",
+                  "paper_trades:389"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 3.4176185531325722,
+                "loss_over_win": 3.4557704706640875,
                 "loss_over_win_ci": {
-                  "hi": 7.1357789037190384,
-                  "lo": 1.504793779931602,
-                  "mean": 3.7912503838115494,
+                  "hi": 7.209886036724386,
+                  "lo": 1.5232156864581263,
+                  "mean": 3.82951853497954,
                   "n_rep": 10000
                 },
                 "loss_side_bar": 1.5,
@@ -1864,21 +1865,21 @@
                 },
                 "max_drawdown": -3933.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 92,
+                "n": 93,
                 "n_blocks": 20,
                 "n_losses": 36,
                 "n_scratch": 0,
-                "n_wins": 56,
-                "share_leg_total": 12500.99999999999,
+                "n_wins": 57,
+                "share_leg_total": 12401.99999999999,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": -3074.0,
-                "win_rate": 0.6086956521739131,
+                "total": -3057.0,
+                "win_rate": 0.6129032258064516,
                 "win_rate_ci": {
-                  "hi": 0.7721518987341772,
-                  "lo": 0.47058823529411764,
-                  "mean": 0.6123432822548208,
+                  "hi": 0.7761194029850746,
+                  "lo": 0.47540983606557374,
+                  "mean": 0.6164917732322865,
                   "n_rep": 10000
                 },
                 "yield_badges": [
@@ -1886,8 +1887,8 @@
                 ]
               },
               "net": {
-                "annualized_yield": -1.2687414548235343,
-                "avg_loss": -104.89285714285712,
+                "annualized_yield": -1.3285251055477445,
+                "avg_loss": -104.10344827586205,
                 "avg_win": 85.80000000000003,
                 "basis": "net",
                 "bootstrap": {
@@ -1906,23 +1907,23 @@
                     "2026-W52"
                   ],
                   "expectancy_ci": {
-                    "hi": 19.935222567287802,
-                    "lo": -91.02427811550153,
-                    "mean": -37.75014330178072,
+                    "hi": 17.536684245220854,
+                    "lo": -90.86129391390398,
+                    "mean": -38.824884234224726,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 2.3130481949275072,
-                    "lo": 0.7286295679036984,
-                    "mean": 1.3054623990901895,
+                    "hi": 2.285207162024022,
+                    "lo": 0.7293356224741614,
+                    "mean": 1.2973074686748773,
                     "n_rep": 9998
                   },
                   "n_blocks": 12,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.6046511627906976,
-                    "lo": 0.10526315789473684,
-                    "mean": 0.3482297014052888,
+                    "hi": 0.5909090909090909,
+                    "lo": 0.10344827586206896,
+                    "mean": 0.33997006232884214,
                     "n_rep": 10000
                   }
                 },
@@ -1930,7 +1931,7 @@
                 "collateral_modelled": false,
                 "concentration": {
                   "badge": false,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = 18.8% (#paper_trades:329, #paper_trades:305, #paper_trades:309)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = 18.0% (#paper_trades:329, #paper_trades:305, #paper_trades:309)",
                   "ids": [
                     "paper_trades:329",
                     "paper_trades:305",
@@ -1944,30 +1945,30 @@
                     "CCJ",
                     "CCJ"
                   ],
-                  "top1": -0.2242424242424245,
-                  "top3": 0.18848484848484845
+                  "top1": -0.21362586605080852,
+                  "top3": 0.17956120092378747
                 },
                 "ex_top_contributors": {
-                  "expectancy": -33.47499999999998,
+                  "expectancy": -34.658536585365844,
                   "ids": [
                     "paper_trades:329",
                     "paper_trades:305",
                     "paper_trades:309"
                   ],
-                  "n_remaining": 40,
+                  "n_remaining": 41,
                   "state": "OK",
                   "tickers": [
                     "CCJ",
                     "CCJ",
                     "CCJ"
                   ],
-                  "value": -1338.9999999999993
+                  "value": -1420.9999999999995
                 },
-                "expectancy": -38.37209302325579,
+                "expectancy": -39.363636363636346,
                 "expectancy_ci": {
-                  "hi": 19.935222567287802,
-                  "lo": -91.02427811550153,
-                  "mean": -37.75014330178072,
+                  "hi": 17.536684245220854,
+                  "lo": -90.86129391390398,
+                  "mean": -38.824884234224726,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -2019,14 +2020,15 @@
                   "paper_trades:358",
                   "paper_trades:364",
                   "paper_trades:365",
-                  "paper_trades:379"
+                  "paper_trades:379",
+                  "paper_trades:389"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 1.222527472527472,
+                "loss_over_win": 1.2133269029820748,
                 "loss_over_win_ci": {
-                  "hi": 2.3130481949275072,
-                  "lo": 0.7286295679036984,
-                  "mean": 1.3054623990901895,
+                  "hi": 2.285207162024022,
+                  "lo": 0.7293356224741614,
+                  "mean": 1.2973074686748773,
                   "n_rep": 9998
                 },
                 "loss_side_bar": 1.5,
@@ -2038,21 +2040,21 @@
                 },
                 "max_drawdown": -2256.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 43,
+                "n": 44,
                 "n_blocks": 12,
-                "n_losses": 28,
+                "n_losses": 29,
                 "n_scratch": 0,
                 "n_wins": 15,
-                "share_leg_total": -1975.999999999999,
+                "share_leg_total": -2074.999999999999,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": -1649.999999999999,
-                "win_rate": 0.3488372093023256,
+                "total": -1731.999999999999,
+                "win_rate": 0.3409090909090909,
                 "win_rate_ci": {
-                  "hi": 0.6046511627906976,
-                  "lo": 0.10526315789473684,
-                  "mean": 0.3482297014052888,
+                  "hi": 0.5909090909090909,
+                  "lo": 0.10344827586206896,
+                  "mean": 0.33997006232884214,
                   "n_rep": 10000
                 },
                 "yield_badges": [
@@ -2061,15 +2063,15 @@
               }
             },
             "capture_label": "option leg only, by construction",
-            "capture_rate": -0.33171468652206754,
+            "capture_rate": -0.32888649811726733,
             "era": "cohort",
             "identical_badge": null,
             "identical_by_construction": false,
             "instrument": "CC",
             "lane": "PAPER",
             "population_divergence": {
-              "book_n": 92,
-              "net_n": 43,
+              "book_n": 93,
+              "net_n": 44,
               "reason": "the net basis excludes CC rows written over shares that were never recorded (\u00a711.2); the book basis includes them because the option leg was traded, priced and settled. These two columns are over different rows and their difference is NOT the share leg."
             },
             "state": "OK"
@@ -2077,9 +2079,9 @@
           "CSP": {
             "bases": {
               "book": {
-                "annualized_yield": 0.04615777744763036,
+                "annualized_yield": 0.049526441106440514,
                 "avg_loss": -97.96363636363637,
-                "avg_win": 57.607142857142854,
+                "avg_win": 57.89380530973451,
                 "basis": "book",
                 "bootstrap": {
                   "blocks": [
@@ -2107,23 +2109,23 @@
                     "2026-W52"
                   ],
                   "expectancy_ci": {
-                    "hi": 33.636761339991665,
-                    "lo": -22.73985747192629,
-                    "mean": 6.604557877997454,
+                    "hi": 33.98894690958261,
+                    "lo": -22.14457137765104,
+                    "mean": 7.117112705987005,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 2.2046968473016575,
-                    "lo": 1.1638365823328365,
-                    "mean": 1.6790354134840264,
+                    "hi": 2.180360586296081,
+                    "lo": 1.1611019774971647,
+                    "mean": 1.6695538368681349,
                     "n_rep": 10000
                   },
                   "n_blocks": 22,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.8068201410658307,
-                    "lo": 0.5244733924611974,
-                    "mean": 0.6711972250107322,
+                    "hi": 0.8085106382978723,
+                    "lo": 0.5257124542124542,
+                    "mean": 0.6732026992838881,
                     "n_rep": 10000
                   }
                 },
@@ -2131,7 +2133,7 @@
                 "collateral_modelled": false,
                 "concentration": {
                   "badge": false,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = -30.7% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = -28.3% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
@@ -2145,30 +2147,30 @@
                     "NOW",
                     "KLAC"
                   ],
-                  "top1": -0.2706766917293233,
-                  "top3": -0.3073308270676692
+                  "top1": -0.24956672443674177,
+                  "top3": -0.2833622183708839
                 },
                 "ex_top_contributors": {
-                  "expectancy": 8.481707317073171,
+                  "expectancy": 8.975757575757576,
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
                     "paper_trades:326"
                   ],
-                  "n_remaining": 164,
+                  "n_remaining": 165,
                   "state": "OK",
                   "tickers": [
                     "NOW",
                     "NOW",
                     "KLAC"
                   ],
-                  "value": 1391.0
+                  "value": 1481.0
                 },
-                "expectancy": 6.37125748502994,
+                "expectancy": 6.869047619047619,
                 "expectancy_ci": {
-                  "hi": 33.636761339991665,
-                  "lo": -22.73985747192629,
-                  "mean": 6.604557877997454,
+                  "hi": 33.98894690958261,
+                  "lo": -22.14457137765104,
+                  "mean": 7.117112705987005,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -2331,6 +2333,7 @@
                   "paper_trades:357",
                   "paper_trades:359",
                   "paper_trades:360",
+                  "paper_trades:362",
                   "paper_trades:363",
                   "paper_trades:366",
                   "paper_trades:367",
@@ -2347,11 +2350,11 @@
                   "paper_trades:383"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 1.7005466944710592,
+                "loss_over_win": 1.692126400044468,
                 "loss_over_win_ci": {
-                  "hi": 2.2046968473016575,
-                  "lo": 1.1638365823328365,
-                  "mean": 1.6790354134840264,
+                  "hi": 2.180360586296081,
+                  "lo": 1.1611019774971647,
+                  "mean": 1.6695538368681349,
                   "n_rep": 10000
                 },
                 "loss_side_bar": 1.5,
@@ -2363,29 +2366,29 @@
                 },
                 "max_drawdown": -2339.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 167,
+                "n": 168,
                 "n_blocks": 22,
                 "n_losses": 55,
                 "n_scratch": 0,
-                "n_wins": 112,
+                "n_wins": 113,
                 "share_leg_total": 0.0,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": 1064.0,
-                "win_rate": 0.6706586826347305,
+                "total": 1154.0,
+                "win_rate": 0.6726190476190477,
                 "win_rate_ci": {
-                  "hi": 0.8068201410658307,
-                  "lo": 0.5244733924611974,
-                  "mean": 0.6711972250107322,
+                  "hi": 0.8085106382978723,
+                  "lo": 0.5257124542124542,
+                  "mean": 0.6732026992838881,
                   "n_rep": 10000
                 },
                 "yield_badges": []
               },
               "net": {
-                "annualized_yield": 0.04615777744763036,
+                "annualized_yield": 0.049526441106440514,
                 "avg_loss": -97.96363636363637,
-                "avg_win": 57.607142857142854,
+                "avg_win": 57.89380530973451,
                 "basis": "net",
                 "bootstrap": {
                   "blocks": [
@@ -2413,23 +2416,23 @@
                     "2026-W52"
                   ],
                   "expectancy_ci": {
-                    "hi": 33.636761339991665,
-                    "lo": -22.73985747192629,
-                    "mean": 6.604557877997454,
+                    "hi": 33.98894690958261,
+                    "lo": -22.14457137765104,
+                    "mean": 7.117112705987005,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 2.2046968473016575,
-                    "lo": 1.1638365823328365,
-                    "mean": 1.6790354134840264,
+                    "hi": 2.180360586296081,
+                    "lo": 1.1611019774971647,
+                    "mean": 1.6695538368681349,
                     "n_rep": 10000
                   },
                   "n_blocks": 22,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.8068201410658307,
-                    "lo": 0.5244733924611974,
-                    "mean": 0.6711972250107322,
+                    "hi": 0.8085106382978723,
+                    "lo": 0.5257124542124542,
+                    "mean": 0.6732026992838881,
                     "n_rep": 10000
                   }
                 },
@@ -2437,7 +2440,7 @@
                 "collateral_modelled": false,
                 "concentration": {
                   "badge": false,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = -30.7% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = -28.3% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
@@ -2451,30 +2454,30 @@
                     "NOW",
                     "KLAC"
                   ],
-                  "top1": -0.2706766917293233,
-                  "top3": -0.3073308270676692
+                  "top1": -0.24956672443674177,
+                  "top3": -0.2833622183708839
                 },
                 "ex_top_contributors": {
-                  "expectancy": 8.481707317073171,
+                  "expectancy": 8.975757575757576,
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
                     "paper_trades:326"
                   ],
-                  "n_remaining": 164,
+                  "n_remaining": 165,
                   "state": "OK",
                   "tickers": [
                     "NOW",
                     "NOW",
                     "KLAC"
                   ],
-                  "value": 1391.0
+                  "value": 1481.0
                 },
-                "expectancy": 6.37125748502994,
+                "expectancy": 6.869047619047619,
                 "expectancy_ci": {
-                  "hi": 33.636761339991665,
-                  "lo": -22.73985747192629,
-                  "mean": 6.604557877997454,
+                  "hi": 33.98894690958261,
+                  "lo": -22.14457137765104,
+                  "mean": 7.117112705987005,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -2637,6 +2640,7 @@
                   "paper_trades:357",
                   "paper_trades:359",
                   "paper_trades:360",
+                  "paper_trades:362",
                   "paper_trades:363",
                   "paper_trades:366",
                   "paper_trades:367",
@@ -2653,11 +2657,11 @@
                   "paper_trades:383"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 1.7005466944710592,
+                "loss_over_win": 1.692126400044468,
                 "loss_over_win_ci": {
-                  "hi": 2.2046968473016575,
-                  "lo": 1.1638365823328365,
-                  "mean": 1.6790354134840264,
+                  "hi": 2.180360586296081,
+                  "lo": 1.1611019774971647,
+                  "mean": 1.6695538368681349,
                   "n_rep": 10000
                 },
                 "loss_side_bar": 1.5,
@@ -2669,28 +2673,28 @@
                 },
                 "max_drawdown": -2339.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 167,
+                "n": 168,
                 "n_blocks": 22,
                 "n_losses": 55,
                 "n_scratch": 0,
-                "n_wins": 112,
+                "n_wins": 113,
                 "share_leg_total": 0.0,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": 1064.0,
-                "win_rate": 0.6706586826347305,
+                "total": 1154.0,
+                "win_rate": 0.6726190476190477,
                 "win_rate_ci": {
-                  "hi": 0.8068201410658307,
-                  "lo": 0.5244733924611974,
-                  "mean": 0.6711972250107322,
+                  "hi": 0.8085106382978723,
+                  "lo": 0.5257124542124542,
+                  "mean": 0.6732026992838881,
                   "n_rep": 10000
                 },
                 "yield_badges": []
               }
             },
             "capture_label": "option leg only, by construction",
-            "capture_rate": 0.06568712186689715,
+            "capture_rate": 0.07048619594429514,
             "era": "cohort",
             "identical_badge": "identical by construction",
             "identical_by_construction": true,
@@ -4046,18 +4050,18 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-23T17:27:35.114250+00:00",
+        "as_of": "2026-12-23T17:42:45.014415+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
         "closed_rows": {
-          "paper_trades": 370,
+          "paper_trades": 372,
           "spread_trades": 202
         },
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-23T17:00:07.897970+00:00",
+        "db_mtime": "2026-12-23T17:35:36.576883+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4069,7 +4073,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-23T11:03:01",
+          "last_ok": "2026-12-23T12:33:34",
           "streak": 0
         },
         "csp_scan": {
@@ -4080,8 +4084,8 @@
       }
     }
   },
-  "generated_at": "2026-12-23T17:27:33.544323+00:00",
-  "generated_at_et": "2026-12-23 12:27 EST",
+  "generated_at": "2026-12-23T17:42:37.524597+00:00",
+  "generated_at_et": "2026-12-23 12:42 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4113,7 +4117,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4271,49 +4275,49 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 6,
+      "count_today": 7,
       "last": [
-        "2026-12-23 11:07:11,144 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out",
         "2026-12-23 11:14:11,157 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 2/2): timed out",
-        "2026-12-23 11:14:11,162 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-23 11:14:11,162 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out",
+        "2026-12-23 12:37:12,492 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
       ]
     },
     "dashboard.log": {
-      "count_today": 8,
+      "count_today": 9,
       "last": [
-        "2026-12-23 11:07:01,025 [wheel.signal_engine] ERROR: Option chain lookup failed for LMT: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-23 11:08:05,177 [wheel.signal_engine] ERROR: Option chain lookup failed for LOW: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-23 11:11:00,845 [wheel.signal_engine] WARNING: IV/HV spread calc failed for DIA: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-23 11:11:00,845 [wheel.signal_engine] WARNING: IV/HV spread calc failed for DIA: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-23 12:35:05,665 [wheel.signal_engine] ERROR: Option chain lookup failed for MSFT: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-23 12:40:07,003 [wheel.signal_engine] WARNING: IV/HV spread calc failed for DIS: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 4,
+      "count_today": 6,
       "last": [
-        "2026-12-23 09:50:34,785 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 42, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-23 11:05:35,756 [position_marks] INFO: shadow sweep 2026-12-23T11:05:03: 44 lifetime(s), 43 priced, 1 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-23 11:05:35,756 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 43, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-23 11:05:35,756 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 43, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-23 12:35:36,578 [position_marks] INFO: shadow sweep 2026-12-23T12:35:06: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-23 12:35:36,578 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 4,
+      "count_today": 6,
       "last": [
-        "2026-12-23 09:50:34,785 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 42, 'NO_QUOTE': 2, 'NON_FINITE': 0}; failed=[] missing=[]",
-        "2026-12-23 11:05:35,756 [position_marks] INFO: shadow sweep 2026-12-23T11:05:03: 44 lifetime(s), 43 priced, 1 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-23 11:05:35,756 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 43, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-23 11:05:35,756 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 43, 'NO_QUOTE': 1, 'NON_FINITE': 0}; failed=[] missing=[]",
+        "2026-12-23 12:35:36,578 [position_marks] INFO: shadow sweep 2026-12-23T12:35:06: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-23 12:35:36,578 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-23T17:00:07.902227+00:00",
+    "last_updated": "2026-12-23T17:30:06.795197+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 27.5,
+  "positions_handoff_age_min": 12.6,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-23T17:26:14.860061+00:00",
-    "last_pull_ok": "2026-12-23T17:26:14.860061+00:00",
+    "last_poll": "2026-12-23T17:42:20.891126+00:00",
+    "last_pull_ok": "2026-12-23T17:42:20.891126+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
