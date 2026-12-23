@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 1239.7,
+    "age_min": 1254.8,
     "file": "2026-12-22-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-23T04:39:47",
+      "as_of": "2026-12-23T04:54:51",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,11 +614,11 @@
       }
     },
     "health": {
-      "account_value": 228026.93,
-      "capital_deployed": 0,
-      "cash_available": 452.54,
-      "cash_reserve_pct": 0.19845901534524896,
-      "daily_pnl_pct": 0.0,
+      "account_value": null,
+      "cash_available": null,
+      "cash_reserve_pct": null,
+      "degraded": true,
+      "error": "live account unreadable \u2014 see logs/dashboard.log",
       "halt": {
         "days_halted": null,
         "gate_note": null,
@@ -627,7 +627,8 @@
         "source": null,
         "tripped_at": null
       },
-      "health_status": "YELLOW \u2014 Monitor closely",
+      "health_status": "DEGRADED \u2014 LIVE ACCOUNT NOT AVAILABLE",
+      "live_account": "NOT AVAILABLE",
       "live_lane": {
         "account": "schwab_wheel",
         "basis": "none",
@@ -639,16 +640,7 @@
         "state": "NOT_CONFIGURED",
         "state_source": "live_schwab_wheel"
       },
-      "open_ccs": 0,
-      "open_csps": 0,
-      "pct_deployed": 0.0,
-      "sector_exposure": {},
-      "term_structure": "contango",
-      "total_positions": 0,
-      "unique_underlyings": 0,
-      "vix": 17.3,
-      "vix_regime": "normal",
-      "weekly_pnl_pct": 0.0
+      "vix": 17.2
     },
     "kpi": {
       "bases": [
@@ -4042,7 +4034,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-23T09:39:47.721027+00:00",
+        "as_of": "2026-12-23T09:54:51.406371+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4076,8 +4068,8 @@
       }
     }
   },
-  "generated_at": "2026-12-23T09:39:44.330936+00:00",
-  "generated_at_et": "2026-12-23 04:39 EST",
+  "generated_at": "2026-12-23T09:54:50.900925+00:00",
+  "generated_at_et": "2026-12-23 04:54 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4257,18 +4249,25 @@
       "running": false
     }
   ],
-  "log_flags_today": {},
+  "log_flags_today": {
+    "dashboard.log": {
+      "count_today": 1,
+      "last": [
+        "2026-12-23 04:54:50,944 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
+    }
+  },
   "positions_handoff": {
     "last_updated": "2026-12-22T21:00:03.692488+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 759.7,
+  "positions_handoff_age_min": 774.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-23T09:37:58.186509+00:00",
-    "last_pull_ok": "2026-12-23T09:37:58.186509+00:00",
+    "last_poll": "2026-12-23T09:54:04.233954+00:00",
+    "last_pull_ok": "2026-12-23T09:54:04.233954+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
