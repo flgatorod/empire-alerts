@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 458.0,
+    "age_min": 473.1,
     "file": "2026-12-24-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-24T15:38:12",
+      "as_of": "2026-12-24T15:53:22",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 232856.26,
+      "account_value": 232913.16,
       "capital_deployed": 0,
       "cash_available": 502.53999999999996,
-      "cash_reserve_pct": 0.21581554217181015,
+      "cash_reserve_pct": 0.2157628190695622,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4070,7 +4070,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-24T20:38:12.980358+00:00",
+        "as_of": "2026-12-24T20:53:22.576012+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4081,7 +4081,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-24T20:30:07.176779+00:00",
+        "db_mtime": "2026-12-24T20:45:08.236512+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4093,7 +4093,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-24T14:33:25",
+          "last_ok": "2026-12-24T15:48:36",
           "streak": 0
         },
         "csp_scan": {
@@ -4104,8 +4104,8 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:38:09.932373+00:00",
-  "generated_at_et": "2026-12-24 15:38 EST",
+  "generated_at": "2026-12-24T20:53:15.095710+00:00",
+  "generated_at_et": "2026-12-24 15:53 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4137,7 +4137,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4295,11 +4295,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 27,
+      "count_today": 28,
       "last": [
-        "2026-12-24 14:44:21,029 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 13 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
         "2026-12-24 14:44:21,030 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 13 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-24 14:44:21,034 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-24 14:44:21,034 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out",
+        "2026-12-24 15:52:08,262 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
       ]
     },
     "dashboard.log": {
@@ -4316,11 +4316,11 @@
       ]
     },
     "paper_execution.log": {
-      "count_today": 34,
+      "count_today": 40,
       "last": [
-        "2026-12-24 14:33:59,000 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-24 14:34:14,040 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: GBTC edge 76 \u2014 would open but blocked: NO_BACKING: GBTC needs 100 shares for 1 contract(s); available 0 (lots 0 + mirror 0 - claimed 0)\" to buddy \"",
-        "2026-12-24 14:34:14,041 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-24 15:49:08,618 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-24 15:49:23,651 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: GBTC edge 76 \u2014 would open but blocked: NO_BACKING: GBTC needs 100 shares for 1 contract(s); available 0 (lots 0 + mirror 0 - claimed 0)\" to buddy \"",
+        "2026-12-24 15:49:23,652 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
     },
     "shadow-sweep.log": {
@@ -4340,7 +4340,7 @@
       ]
     },
     "spread_execution.log": {
-      "count_today": 8,
+      "count_today": 6,
       "last": [
         "2026-12-24 11:05:35,066 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
         "2026-12-24 11:05:50,109 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER OPENED: PUT_CREDIT_SPREAD LLY $1265.0 \u2014 Edge 82 (tier_1) \u2014 edge match\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
@@ -4354,11 +4354,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 8.1,
+  "positions_handoff_age_min": 23.3,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-24T20:36:36.574557+00:00",
-    "last_pull_ok": "2026-12-24T20:36:36.574557+00:00",
+    "last_poll": "2026-12-24T20:52:41.081497+00:00",
+    "last_pull_ok": "2026-12-24T20:52:41.081497+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
