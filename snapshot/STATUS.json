@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 185.9,
+    "age_min": 201.0,
     "file": "2026-12-24-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-24T11:06:10",
+      "as_of": "2026-12-24T11:21:16",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 234078.52,
+      "account_value": 234313.44,
       "capital_deployed": 0,
       "cash_available": 514.23,
-      "cash_reserve_pct": 0.21968269450780875,
+      "cash_reserve_pct": 0.2194624431274621,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4068,7 +4068,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-24T16:06:10.200228+00:00",
+        "as_of": "2026-12-24T16:21:16.797557+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4079,7 +4079,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-24T16:05:35.094385+00:00",
+        "db_mtime": "2026-12-24T16:14:42.128055+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4095,15 +4095,15 @@
           "streak": 0
         },
         "csp_scan": {
-          "last_fail": "2026-12-24T09:59:10",
+          "last_fail": "2026-12-24T11:14:27",
           "last_ok": "2026-12-22T13:33:21",
-          "streak": 9
+          "streak": 10
         }
       }
     }
   },
-  "generated_at": "2026-12-24T16:06:04.081353+00:00",
-  "generated_at_et": "2026-12-24 11:06 EST",
+  "generated_at": "2026-12-24T16:21:13.603887+00:00",
+  "generated_at_et": "2026-12-24 11:21 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4135,7 +4135,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4293,19 +4293,19 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 7,
+      "count_today": 12,
       "last": [
-        "2026-12-24 09:59:25,092 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out",
-        "2026-12-24 11:00:27,046 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER CLOSED \u2705: CSCO CSP \u2014 PROFIT_TARGET \u2014 $+99 (+60.4%)\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-24 11:00:27,047 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-24 11:14:42,119 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 10 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
+        "2026-12-24 11:14:42,120 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 10 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
+        "2026-12-24 11:14:42,122 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
       ]
     },
     "dashboard.log": {
-      "count_today": 7,
+      "count_today": 9,
       "last": [
-        "2026-12-24 11:01:14,344 [wheel.signal_engine] ERROR: Option chain lookup failed for COP: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-24 11:05:00,556 [wheel.signal_engine] ERROR: Option chain lookup failed for AAPL: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-24 11:05:10,252 [empire.spread_scanners] WARNING: CALL_CREDIT_SPREAD AMD chain failed: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-24 11:05:10,252 [empire.spread_scanners] WARNING: CALL_CREDIT_SPREAD AMD chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-24 11:15:01,447 [wheel.signal_engine] ERROR: Option chain lookup failed for ISRG: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-24 11:15:09,404 [wheel.signal_engine] ERROR: Option chain lookup failed for DE: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "morning-scan.log": {
@@ -4353,11 +4353,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 6.0,
+  "positions_handoff_age_min": 21.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-24T16:05:04.569321+00:00",
-    "last_pull_ok": "2026-12-24T16:05:04.569321+00:00",
+    "last_poll": "2026-12-24T16:21:10.228541+00:00",
+    "last_pull_ok": "2026-12-24T16:21:10.228541+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
