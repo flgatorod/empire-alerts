@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 593.9,
+    "age_min": 608.9,
     "file": "2026-12-24-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-24T17:54:06",
+      "as_of": "2026-12-24T18:09:09",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4070,7 +4070,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-24T22:54:06.222888+00:00",
+        "as_of": "2026-12-24T23:09:09.612495+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4104,8 +4104,8 @@
       }
     }
   },
-  "generated_at": "2026-12-24T22:54:03.914404+00:00",
-  "generated_at_et": "2026-12-24 17:54 EST",
+  "generated_at": "2026-12-24T23:09:08.359732+00:00",
+  "generated_at_et": "2026-12-24 18:09 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4316,6 +4316,12 @@
         "2026-12-24 16:35:20,170 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"Gate: 219/25 qualifying (strict basis; 219 survive current policy), managed losses 50/4, CSPs 143. CAUTION: regime narrative is 48d old (updated 2026-11-06) \u2014 treat it"
       ]
     },
+    "kronos.log": {
+      "count_today": 1,
+      "last": [
+        "[FALLBACK] iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"KRONOS (research, not advice) 2026-12-24 \u2192 2027-01-07: NVDA +13.8%, MSFT +5.8%, TSLA +2.2%, SPY +0.4%, AAPL -0.9%, QQQ -2.2%, IWM -3.2%, AVGO -3.5%, META -4.8%, AMD -27.1%. Track: 52% dir hit, 5.0% MAPE (n="
+      ]
+    },
     "morning-scan.log": {
       "count_today": 1,
       "last": [
@@ -4361,11 +4367,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 114.0,
+  "positions_handoff_age_min": 129.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-24T22:53:15.015174+00:00",
-    "last_pull_ok": "2026-12-24T22:53:15.015174+00:00",
+    "last_poll": "2026-12-24T23:07:17.589692+00:00",
+    "last_pull_ok": "2026-12-24T23:07:17.589692+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
