@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 110.4,
+    "age_min": 125.6,
     "file": "2026-12-24-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-24T09:50:36",
+      "as_of": "2026-12-24T10:05:48",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 233101.52,
+      "account_value": 234147.15,
       "capital_deployed": 0,
       "cash_available": 514.23,
-      "cash_reserve_pct": 0.2206034520924617,
+      "cash_reserve_pct": 0.21961830413054356,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 15.3,
+      "vix": 15.2,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4062,7 +4062,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-24T14:50:36.676074+00:00",
+        "as_of": "2026-12-24T15:05:48.630539+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4073,7 +4073,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-24T14:50:36.549327+00:00",
+        "db_mtime": "2026-12-24T15:00:06.231645+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4089,15 +4089,15 @@
           "streak": 0
         },
         "csp_scan": {
-          "last_fail": "2026-12-23T15:59:10",
+          "last_fail": "2026-12-24T09:59:10",
           "last_ok": "2026-12-22T13:33:21",
-          "streak": 8
+          "streak": 9
         }
       }
     }
   },
-  "generated_at": "2026-12-24T14:50:29.961522+00:00",
-  "generated_at_et": "2026-12-24 09:50 EST",
+  "generated_at": "2026-12-24T15:05:46.543510+00:00",
+  "generated_at_et": "2026-12-24 10:05 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4129,7 +4129,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4229,12 +4229,12 @@
     {
       "label": "com.empire.shadow-sweep",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.spread-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.token-check",
@@ -4286,10 +4286,20 @@
         "2026-12-24 07:02:06,698 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
       ]
     },
-    "dashboard.log": {
-      "count_today": 1,
+    "csp_execution.log": {
+      "count_today": 5,
       "last": [
-        "2026-12-24 09:46:05,045 [empire.dashboard] ERROR: CC scan RR: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-24 09:59:25,088 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 9 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' t",
+        "2026-12-24 09:59:25,088 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 9 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
+        "2026-12-24 09:59:25,092 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+      ]
+    },
+    "dashboard.log": {
+      "count_today": 3,
+      "last": [
+        "2026-12-24 09:46:05,045 [empire.dashboard] ERROR: CC scan RR: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-24 10:03:05,826 [wheel.signal_engine] ERROR: Option chain lookup failed for ARM: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-24 10:04:06,491 [wheel.signal_engine] WARNING: IV/HV spread calc failed for XLP: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "morning-scan.log": {
@@ -4305,19 +4315,40 @@
         "2026-12-24 09:49:46,950 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: NXE edge 75 \u2014 would open but blocked: delta 0.712 outside ratified band 0.20-0.30\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
         "2026-12-24 09:49:46,951 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
+    },
+    "shadow-sweep.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-24 09:50:39,466 [position_marks] INFO: shadow sweep 2026-12-24T09:50:04: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-24 09:50:39,466 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+      ]
+    },
+    "shadow_sweep.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-24 09:50:39,466 [position_marks] INFO: shadow sweep 2026-12-24T09:50:04: 44 lifetime(s), 44 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-24 09:50:39,466 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 44 lifetime(s): {'PRICED': 44, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+      ]
+    },
+    "spread_execution.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-24 09:50:49,435 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER OPENED: IRON_CONDOR GOOGL $325.0 \u2014 Edge 79 (tier_1) \u2014 edge match\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-24 09:50:49,436 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+      ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-24T14:30:09.313698+00:00",
+    "last_updated": "2026-12-24T15:00:06.236101+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 20.5,
+  "positions_handoff_age_min": 5.7,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-24T14:48:34.830158+00:00",
-    "last_pull_ok": "2026-12-24T14:48:34.830158+00:00",
+    "last_poll": "2026-12-24T15:04:42.516109+00:00",
+    "last_pull_ok": "2026-12-24T15:04:42.516109+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
