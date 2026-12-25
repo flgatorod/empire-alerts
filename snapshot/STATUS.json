@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 497.7,
+    "age_min": 512.8,
     "file": "2026-12-25-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-25T16:17:55",
+      "as_of": "2026-12-25T16:32:59",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4072,7 +4072,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-25T21:17:55.329221+00:00",
+        "as_of": "2026-12-25T21:32:59.891053+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4106,8 +4106,8 @@
       }
     }
   },
-  "generated_at": "2026-12-25T21:17:53.243457+00:00",
-  "generated_at_et": "2026-12-25 16:17 EST",
+  "generated_at": "2026-12-25T21:32:57.603108+00:00",
+  "generated_at_et": "2026-12-25 16:32 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4312,6 +4312,14 @@
         "2026-12-25 08:00:27,609 [empire.briefing] INFO: iMessage: {'sent': False, 'reason': 'imessage_failed', 'state': {'date': '2026-12-25', 'total_count': 0, 'by_priority': {'high': 0, 'normal': 0, 'low': 0}, 'dedup_keys': []}}"
       ]
     },
+    "daily_summary.log": {
+      "count_today": 3,
+      "last": [
+        "2026-12-25 16:30:19,716 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER EOD: 1 opened, 1 closed ($+40). Open book: 18 trades, $+1413 unrealized. Blocked today: 1 CCs (ticker-open), 1 spreads (capacity), 4 spreads (ticker-open)",
+        "2026-12-25 16:30:19,717 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-25 16:30:19,740 [empire.daily_summary] INFO: alert: sent=False reason=imessage_failed"
+      ]
+    },
     "morning-scan.log": {
       "count_today": 1,
       "last": [
@@ -4340,11 +4348,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 17.8,
+  "positions_handoff_age_min": 32.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-25T21:17:46.861296+00:00",
-    "last_pull_ok": "2026-12-25T21:17:46.861296+00:00",
+    "last_poll": "2026-12-25T21:31:49.655431+00:00",
+    "last_pull_ok": "2026-12-25T21:31:49.655431+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
