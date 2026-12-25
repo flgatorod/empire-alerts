@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 270.5,
+    "age_min": 285.9,
     "file": "2026-12-25-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-25T12:30:41",
+      "as_of": "2026-12-25T12:46:04",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4072,7 +4072,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-25T17:30:41.868189+00:00",
+        "as_of": "2026-12-25T17:46:05.063338+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4083,7 +4083,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-25T17:30:11.559993+00:00",
+        "db_mtime": "2026-12-25T17:44:26.632030+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4095,19 +4095,19 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-25T11:03:03",
+          "last_ok": "2026-12-25T12:34:03",
           "streak": 0
         },
         "csp_scan": {
-          "last_fail": "2026-12-25T11:14:08",
+          "last_fail": "2026-12-25T12:44:11",
           "last_ok": "2026-12-22T13:33:21",
-          "streak": 16
+          "streak": 17
         }
       }
     }
   },
-  "generated_at": "2026-12-25T17:30:27.815540+00:00",
-  "generated_at_et": "2026-12-25 12:30 EST",
+  "generated_at": "2026-12-25T17:45:45.900033+00:00",
+  "generated_at_et": "2026-12-25 12:45 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4139,7 +4139,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4204,7 +4204,7 @@
     {
       "label": "com.empire.paper-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.positions-sync",
@@ -4244,7 +4244,7 @@
     {
       "label": "com.empire.spread-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.token-check",
@@ -4297,11 +4297,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 10,
+      "count_today": 15,
       "last": [
-        "2026-12-25 11:14:23,289 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 16 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
-        "2026-12-25 11:14:23,291 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 16 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-25 11:14:23,294 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-25 12:44:26,620 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 17 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
+        "2026-12-25 12:44:26,620 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 17 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
+        "2026-12-25 12:44:26,624 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
       ]
     },
     "daily_briefing.log": {
@@ -4319,11 +4319,11 @@
       ]
     },
     "paper_execution.log": {
-      "count_today": 12,
+      "count_today": 18,
       "last": [
-        "2026-12-25 11:03:35,968 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-25 11:03:51,024 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: GBTC edge 76 \u2014 would open but blocked: NO_BACKING: GBTC needs 100 shares for 1 contract(s); available 0 (lots 0 + mirror 0 - claimed 0)\" to buddy \"",
-        "2026-12-25 11:03:51,025 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-25 12:34:36,901 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-25 12:34:51,955 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: GBTC edge 76 \u2014 would open but blocked: NO_BACKING: GBTC needs 100 shares for 1 contract(s); available 0 (lots 0 + mirror 0 - claimed 0)\" to buddy \"",
+        "2026-12-25 12:34:51,956 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
     },
     "spread_execution.log": {
@@ -4341,11 +4341,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 0.5,
+  "positions_handoff_age_min": 15.9,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-25T17:30:34.294233+00:00",
-    "last_pull_ok": "2026-12-25T17:30:34.294233+00:00",
+    "last_poll": "2026-12-25T17:44:42.704074+00:00",
+    "last_pull_ok": "2026-12-25T17:44:42.704074+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
