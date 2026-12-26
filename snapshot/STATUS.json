@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 950.4,
+    "age_min": 965.5,
     "file": "2026-12-25-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-25T23:50:36",
+      "as_of": "2026-12-26T00:05:43",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4072,7 +4072,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-26T04:50:36.570331+00:00",
+        "as_of": "2026-12-26T05:05:43.188928+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4106,8 +4106,8 @@
       }
     }
   },
-  "generated_at": "2026-12-26T04:50:34.529670+00:00",
-  "generated_at_et": "2026-12-25 23:50 EST",
+  "generated_at": "2026-12-26T05:05:38.663682+00:00",
+  "generated_at_et": "2026-12-26 00:05 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4287,78 +4287,18 @@
       "running": false
     }
   ],
-  "log_flags_today": {
-    "calendar-refresh.log": {
-      "count_today": 44,
-      "last": [
-        "2026-12-25 07:01:57,429 [yfinance] ERROR: XLV: No earnings dates found, symbol may be delisted",
-        "2026-12-25 07:01:57,995 [yfinance] ERROR: HTTP Error 404: {\"quoteSummary\":{\"result\":null,\"error\":{\"code\":\"Not Found\",\"description\":\"No fundamentals data found for symbol: XLY\"}}}",
-        "2026-12-25 07:02:00,508 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
-      ]
-    },
-    "csp_execution.log": {
-      "count_today": 30,
-      "last": [
-        "2026-12-25 15:59:25,213 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 20 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
-        "2026-12-25 15:59:25,213 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 20 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-25 15:59:25,216 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
-      ]
-    },
-    "daily_briefing.log": {
-      "count_today": 3,
-      "last": [
-        "2026-12-25 08:00:27,597 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL 12/25: VIX 14.8 MODERATE\\\\nLIVE: 0 open: \ud83d\udd340 \ud83d\udfe00 \ud83d\udfe10 \ud83d\udfe20\\\\nPAPER: 18 open, yest +0/-2 ($80)\\\\nEvents: OPEX 12-25\\\\nToken: 4d, sync clean\" to buddy \"+[redacted]",
-        "2026-12-25 08:00:27,598 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-25 08:00:27,609 [empire.briefing] INFO: iMessage: {'sent': False, 'reason': 'imessage_failed', 'state': {'date': '2026-12-25', 'total_count': 0, 'by_priority': {'high': 0, 'normal': 0, 'low': 0}, 'dedup_keys': []}}"
-      ]
-    },
-    "daily_summary.log": {
-      "count_today": 3,
-      "last": [
-        "2026-12-25 16:30:19,716 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER EOD: 1 opened, 1 closed ($+40). Open book: 18 trades, $+1413 unrealized. Blocked today: 1 CCs (ticker-open), 1 spreads (capacity), 4 spreads (ticker-open)",
-        "2026-12-25 16:30:19,717 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-25 16:30:19,740 [empire.daily_summary] INFO: alert: sent=False reason=imessage_failed"
-      ]
-    },
-    "eod.log": {
-      "count_today": 1,
-      "last": [
-        "2026-12-25 16:35:18,528 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"Gate: 219/25 qualifying (strict basis; 219 survive current policy), managed losses 50/4, CSPs 143. CAUTION: regime narrative is 49d old (updated 2026-11-06) \u2014 treat it"
-      ]
-    },
-    "morning-scan.log": {
-      "count_today": 1,
-      "last": [
-        "2026-12-25 08:43:40,465 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"\u26aa MORNING BRIEF \u2014 Dec 25\\\\nVIX: 14.8 (VIXRegime.LOW)\\\\nPortfolio: $234K | 0 open\\\\n\\\\nOVERNIGHT:\\\\n  Nikkei: 60,245 (-0.6%) | Hang Seng: 22,697 (+2.1%) | Shanghai: 3,5"
-      ]
-    },
-    "paper_execution.log": {
-      "count_today": 36,
-      "last": [
-        "2026-12-25 15:49:00,519 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-25 15:49:15,580 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: GBTC edge 76 \u2014 would open but blocked: NO_BACKING: GBTC needs 100 shares for 1 contract(s); available 0 (lots 0 + mirror 0 - claimed 0)\" to buddy \"",
-        "2026-12-25 15:49:15,581 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
-      ]
-    },
-    "spread_execution.log": {
-      "count_today": 2,
-      "last": [
-        "2026-12-25 09:51:12,411 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER OPENED: PUT_CREDIT_SPREAD CRM $145.0 \u2014 Edge 66 (tier_2) \u2014 DOWNTREND \u2014 short put at risk\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-25 09:51:12,411 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
-      ]
-    }
-  },
+  "log_flags_today": {},
   "positions_handoff": {
     "last_updated": "2026-12-25T21:00:08.898043+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 470.5,
+  "positions_handoff_age_min": 485.6,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-26T04:50:04.153953+00:00",
-    "last_pull_ok": "2026-12-26T04:50:04.153953+00:00",
+    "last_poll": "2026-12-26T05:04:07.964261+00:00",
+    "last_pull_ok": "2026-12-26T05:04:07.964261+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
