@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 403.4,
+    "age_min": 418.5,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T14:43:49",
+      "as_of": "2026-12-28T14:58:57",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 230872.55,
+      "account_value": 230673.35,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.2176698789007182,
+      "cash_reserve_pct": 0.21785784963889412,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4088,7 +4088,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T19:43:49.186704+00:00",
+        "as_of": "2026-12-28T19:58:57.179324+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4099,7 +4099,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-28T19:36:28.018740+00:00",
+        "db_mtime": "2026-12-28T19:44:57.028265+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4115,15 +4115,15 @@
           "streak": 0
         },
         "csp_scan": {
-          "last_fail": "2026-12-28T13:44:21",
+          "last_fail": "2026-12-28T14:44:41",
           "last_ok": "2026-12-22T13:33:21",
-          "streak": 24
+          "streak": 25
         }
       }
     }
   },
-  "generated_at": "2026-12-28T19:43:39.323136+00:00",
-  "generated_at_et": "2026-12-28 14:43 EST",
+  "generated_at": "2026-12-28T19:58:54.041040+00:00",
+  "generated_at_et": "2026-12-28 14:58 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4155,7 +4155,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4320,11 +4320,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 35,
+      "count_today": 39,
       "last": [
-        "2026-12-28 14:30:41,940 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER CLOSED \u2705: NKE CSP \u2014 PROFIT_TARGET \u2014 $+22 (+52.4%)\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 14:30:41,940 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-28 14:37:41,975 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
+        "2026-12-28 14:44:57,015 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 25 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
+        "2026-12-28 14:44:57,015 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 25 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
+        "2026-12-28 14:44:57,020 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
       ]
     },
     "daily_briefing.log": {
@@ -4336,9 +4336,8 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 3,
+      "count_today": 2,
       "last": [
-        "2026-12-28 12:30:38,262 [empire.spread_scanners] WARNING: IC scan XLE chain failed: Expecting value: line 3 column 9 (char 22)",
         "2026-12-28 13:31:02,814 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)",
         "2026-12-28 14:31:01,187 [wheel.signal_engine] ERROR: Option chain lookup failed for XOM: Expecting value: line 3 column 9 (char 22)"
       ]
@@ -4437,11 +4436,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 13.4,
+  "positions_handoff_age_min": 28.5,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T19:42:23.628297+00:00",
-    "last_pull_ok": "2026-12-28T19:42:23.628297+00:00",
+    "last_poll": "2026-12-28T19:58:35.009752+00:00",
+    "last_pull_ok": "2026-12-28T19:58:35.009752+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
