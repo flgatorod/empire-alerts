@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 463.8,
+    "age_min": 479.0,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T15:44:14",
+      "as_of": "2026-12-28T15:59:25",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 230735.83,
+      "account_value": 231340.34,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.2177988568138724,
+      "cash_reserve_pct": 0.2172297317450126,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 15.6,
+      "vix": 15.4,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4088,7 +4088,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T20:44:14.525523+00:00",
+        "as_of": "2026-12-28T20:59:25.888988+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4099,7 +4099,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-28T20:30:24.215933+00:00",
+        "db_mtime": "2026-12-28T20:45:25.195274+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4111,7 +4111,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-28T14:34:50",
+          "last_ok": "2026-12-28T15:49:42",
           "streak": 0
         },
         "csp_scan": {
@@ -4122,8 +4122,8 @@
       }
     }
   },
-  "generated_at": "2026-12-28T20:44:10.754401+00:00",
-  "generated_at_et": "2026-12-28 15:44 EST",
+  "generated_at": "2026-12-28T20:59:16.849295+00:00",
+  "generated_at_et": "2026-12-28 15:59 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4155,7 +4155,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4320,11 +4320,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 39,
+      "count_today": 43,
       "last": [
-        "2026-12-28 14:44:57,015 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 25 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
-        "2026-12-28 14:44:57,015 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 25 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-28 14:44:57,020 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-28 15:45:20,476 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 15:52:25,216 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out",
+        "2026-12-28 15:59:25,228 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 2/2): timed out"
       ]
     },
     "daily_briefing.log": {
@@ -4336,10 +4336,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 2,
+      "count_today": 4,
       "last": [
-        "2026-12-28 13:31:02,814 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-28 14:31:01,187 [wheel.signal_engine] ERROR: Option chain lookup failed for XOM: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-28 14:31:01,187 [wheel.signal_engine] ERROR: Option chain lookup failed for XOM: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-28 15:46:02,688 [wheel.signal_engine] WARNING: IV/HV spread calc failed for OXY: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-28 15:46:20,914 [empire.spread_scanners] WARNING: IC scan EFA chain failed: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "intraday.log": {
@@ -4359,11 +4360,11 @@
       ]
     },
     "paper_execution.log": {
-      "count_today": 82,
+      "count_today": 98,
       "last": [
-        "2026-12-28 14:36:40,577 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-28 14:36:55,611 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: QBTS edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 14:36:55,612 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-28 15:51:14,805 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-28 15:51:29,834 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: QBTS edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 15:51:29,835 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
     },
     "positions_sync.log": {
@@ -4422,11 +4423,11 @@
       ]
     },
     "spread_execution.log": {
-      "count_today": 25,
+      "count_today": 31,
       "last": [
-        "2026-12-28 14:36:09,567 [empire.spread_exec] WARNING: scan fetch failed (http://localhost:5050/api/scan/put-credit-spreads?show_all=true): timed out",
-        "2026-12-28 14:37:02,028 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 14:37:02,028 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 15:51:32,269 [empire.spread_exec] WARNING: scan fetch failed (http://localhost:5050/api/scan/put-credit-spreads?show_all=true): timed out",
+        "2026-12-28 15:52:24,225 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 15:52:24,226 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     }
   },
@@ -4436,11 +4437,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 13.8,
+  "positions_handoff_age_min": 29.0,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T20:42:49.833435+00:00",
-    "last_pull_ok": "2026-12-28T20:42:49.833435+00:00",
+    "last_poll": "2026-12-28T20:58:59.556356+00:00",
+    "last_pull_ok": "2026-12-28T20:58:59.556356+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
