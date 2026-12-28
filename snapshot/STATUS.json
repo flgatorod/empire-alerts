@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 327.6,
+    "age_min": 342.8,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T13:28:04",
+      "as_of": "2026-12-28T13:43:17",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 229895.9,
+      "account_value": 230273.88,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.2185945899861633,
+      "cash_reserve_pct": 0.21823578080153944,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4086,7 +4086,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T18:28:04.198668+00:00",
+        "as_of": "2026-12-28T18:43:17.812434+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4097,7 +4097,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-28T18:00:23.326387+00:00",
+        "db_mtime": "2026-12-28T18:36:02.340481+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4109,7 +4109,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-28T12:34:39",
+          "last_ok": "2026-12-28T13:33:53",
           "streak": 0
         },
         "csp_scan": {
@@ -4120,8 +4120,8 @@
       }
     }
   },
-  "generated_at": "2026-12-28T18:28:00.952009+00:00",
-  "generated_at_et": "2026-12-28 13:28 EST",
+  "generated_at": "2026-12-28T18:43:06.561475+00:00",
+  "generated_at_et": "2026-12-28 13:43 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4153,7 +4153,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4318,11 +4318,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 23,
+      "count_today": 26,
       "last": [
-        "2026-12-28 12:44:53,626 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 23 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
-        "2026-12-28 12:44:53,627 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 23 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-28 12:44:53,631 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-28 13:30:19,042 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 13:30:19,046 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 13:37:21,901 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
       ]
     },
     "daily_briefing.log": {
@@ -4334,11 +4334,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 3,
+      "count_today": 4,
       "last": [
-        "2026-12-28 11:20:01,065 [wheel.signal_engine] WARNING: IV/HV spread calc failed for ARM: Expecting value: line 3 column 9 (char 22)",
         "2026-12-28 11:21:02,658 [wheel.signal_engine] ERROR: Option chain lookup failed for XLK: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-28 12:30:38,262 [empire.spread_scanners] WARNING: IC scan XLE chain failed: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-28 12:30:38,262 [empire.spread_scanners] WARNING: IC scan XLE chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-28 13:31:02,814 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "intraday.log": {
@@ -4358,19 +4358,19 @@
       ]
     },
     "paper_execution.log": {
-      "count_today": 44,
+      "count_today": 62,
       "last": [
-        "2026-12-28 12:36:11,054 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-28 12:36:26,078 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: QBTS edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 12:36:26,079 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-28 13:35:43,055 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-28 13:35:58,078 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: UCO edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 13:35:58,079 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
     },
     "positions_sync.log": {
-      "count_today": 16,
+      "count_today": 18,
       "last": [
-        "2026-12-28 12:30:20,535 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 13:00:19,095 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 13:00:19,097 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 13:00:19,097 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 13:30:19,042 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 13:30:19,046 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     },
     "premarket.log": {
@@ -4405,41 +4405,41 @@
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 12,
+      "count_today": 16,
       "last": [
-        "2026-12-28 12:35:18,130 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 12:36:06,805 [position_marks] INFO: shadow sweep 2026-12-28T12:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-28 12:36:06,805 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-28 13:35:18,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 13:36:02,341 [position_marks] INFO: shadow sweep 2026-12-28T13:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-28 13:36:02,341 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 12,
+      "count_today": 16,
       "last": [
-        "2026-12-28 12:35:18,130 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 12:36:06,805 [position_marks] INFO: shadow sweep 2026-12-28T12:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-28 12:36:06,805 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-28 13:35:18,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 13:36:02,341 [position_marks] INFO: shadow sweep 2026-12-28T13:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-28 13:36:02,341 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "spread_execution.log": {
-      "count_today": 16,
+      "count_today": 20,
       "last": [
-        "2026-12-28 12:35:45,232 [empire.spread_exec] WARNING: scan fetch failed (http://localhost:5050/api/scan/put-credit-spreads?show_all=true): timed out",
-        "2026-12-28 12:36:37,173 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 12:36:37,174 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 13:30:19,048 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 13:36:55,971 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 13:36:55,972 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-28T18:00:23.331220+00:00",
+    "last_updated": "2026-12-28T18:30:21.222749+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 27.7,
+  "positions_handoff_age_min": 12.9,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T18:27:45.907208+00:00",
-    "last_pull_ok": "2026-12-28T18:27:45.907208+00:00",
+    "last_poll": "2026-12-28T18:41:53.989768+00:00",
+    "last_pull_ok": "2026-12-28T18:41:53.989768+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
