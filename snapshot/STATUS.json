@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 236.9,
+    "age_min": 252.0,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T11:57:20",
+      "as_of": "2026-12-28T12:12:25",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 229533.32,
+      "account_value": 229703.3,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.2189398907313326,
+      "cash_reserve_pct": 0.21877787563348025,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 16.1,
+      "vix": 16.0,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4082,7 +4082,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T16:57:20.423508+00:00",
+        "as_of": "2026-12-28T17:12:25.699113+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4093,7 +4093,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-28T16:30:22.634747+00:00",
+        "db_mtime": "2026-12-28T17:00:22.261460+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4116,8 +4116,8 @@
       }
     }
   },
-  "generated_at": "2026-12-28T16:57:17.303740+00:00",
-  "generated_at_et": "2026-12-28 11:57 EST",
+  "generated_at": "2026-12-28T17:12:23.299422+00:00",
+  "generated_at_et": "2026-12-28 12:12 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4362,11 +4362,11 @@
       ]
     },
     "positions_sync.log": {
-      "count_today": 10,
+      "count_today": 12,
       "last": [
-        "2026-12-28 11:00:19,035 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 11:30:20,031 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 11:30:20,032 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 11:30:20,032 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 12:00:19,040 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 12:00:19,041 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     },
     "premarket.log": {
@@ -4426,16 +4426,16 @@
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-28T16:30:22.639335+00:00",
+    "last_updated": "2026-12-28T17:00:22.266010+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 27.0,
+  "positions_handoff_age_min": 12.1,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T16:57:07.969955+00:00",
-    "last_pull_ok": "2026-12-28T16:57:07.969955+00:00",
+    "last_poll": "2026-12-28T17:11:11.906805+00:00",
+    "last_pull_ok": "2026-12-28T17:11:11.906805+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
