@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 221.8,
+    "age_min": 236.9,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T11:42:14",
+      "as_of": "2026-12-28T11:57:20",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 229074.12,
+      "account_value": 229533.32,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.21937877574297787,
+      "cash_reserve_pct": 0.2189398907313326,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4082,7 +4082,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T16:42:14.797456+00:00",
+        "as_of": "2026-12-28T16:57:20.423508+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4116,8 +4116,8 @@
       }
     }
   },
-  "generated_at": "2026-12-28T16:42:12.034390+00:00",
-  "generated_at_et": "2026-12-28 11:42 EST",
+  "generated_at": "2026-12-28T16:57:17.303740+00:00",
+  "generated_at_et": "2026-12-28 11:57 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4330,7 +4330,7 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 8,
+      "count_today": 6,
       "last": [
         "2026-12-28 11:16:02,393 [wheel.signal_engine] ERROR: Option chain lookup failed for TMO: Expecting value: line 3 column 9 (char 22)",
         "2026-12-28 11:20:01,065 [wheel.signal_engine] WARNING: IV/HV spread calc failed for ARM: Expecting value: line 3 column 9 (char 22)",
@@ -4431,11 +4431,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 11.9,
+  "positions_handoff_age_min": 27.0,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T16:41:05.241846+00:00",
-    "last_pull_ok": "2026-12-28T16:41:05.241846+00:00",
+    "last_poll": "2026-12-28T16:57:07.969955+00:00",
+    "last_pull_ok": "2026-12-28T16:57:07.969955+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
