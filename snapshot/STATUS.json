@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 388.1,
+    "age_min": 403.4,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T14:28:36",
+      "as_of": "2026-12-28T14:43:49",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -156,9 +156,9 @@
           "gap": null,
           "key": "1a",
           "met": true,
-          "n": 222,
+          "n": 223,
           "name": "qualifying trades",
-          "observed": 222,
+          "observed": 223,
           "required": ">=25",
           "status": "PASS"
         },
@@ -177,9 +177,9 @@
           "gap": null,
           "key": "2a",
           "met": true,
-          "n": 144,
+          "n": 145,
           "name": "qualifying CSPs",
-          "observed": 144,
+          "observed": 145,
           "required": ">=10",
           "status": "PASS"
         },
@@ -199,12 +199,12 @@
           "gap": null,
           "key": "3",
           "met": true,
-          "n": 222,
+          "n": 223,
           "name": "cohort holistic net P&L",
-          "observed": 8676.0,
+          "observed": 8698.0,
           "required": ">0",
           "status": "PASS",
-          "top2_contribution_pct": 109.9
+          "top2_contribution_pct": 109.6
         },
         {
           "by_reason": {
@@ -249,7 +249,7 @@
             "2026-11",
             "2026-12"
           ],
-          "n": 222,
+          "n": 223,
           "name": "cohort span",
           "observed": 5,
           "required": ">=2 entry-month buckets",
@@ -303,21 +303,21 @@
         "backfilled_rows": 0,
         "by_option_type": {
           "CC": 81,
-          "CSP": 146
+          "CSP": 147
         },
         "by_tier": {
           "tier_1": 102,
-          "tier_2": 67,
+          "tier_2": 68,
           "tier_3": 43,
           "untiered": 15
         },
         "cc_net_basis": {
-          "expectancy": 39.55,
+          "expectancy": 39.47,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 227,
-          "total_pnl": 8978.0,
-          "win_rate_pct": 59.0,
-          "wins": 134
+          "rows_computable": 228,
+          "total_pnl": 9000.0,
+          "win_rate_pct": 59.2,
+          "wins": 135
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
@@ -326,7 +326,7 @@
           "2026-08-03",
           "2026-12-23"
         ],
-        "expectancy": -10.86,
+        "expectancy": -10.72,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
         "losses": 93,
@@ -386,20 +386,20 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 227,
-        "net_pnl": 8978.0,
+        "net_computable_rows": 228,
+        "net_pnl": 9000.0,
         "note": "PRE-SYMMETRIZATION population: cohort rows INCLUDING the dark-window-stamped ones. Retained so the 2026-09-17 symmetrization ruling's impact is auditable from the payload; the gate counts `strict`, never this.",
         "profit_factor": 0.73,
-        "qualifying": 227,
+        "qualifying": 228,
         "qualifying_target": 25,
-        "settled_rows": 227,
-        "total_pnl_book": -2466.0,
+        "settled_rows": 228,
+        "total_pnl_book": -2444.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 65.2,
-        "win_rate_pct": 59.0,
-        "wins": 134,
-        "wins_book_option_leg": 148
+        "win_rate_book_pct": 65.4,
+        "win_rate_pct": 59.2,
+        "wins": 135,
+        "wins_book_option_leg": 149
       },
       "policy_corrected": {
         "assigned_ids": [],
@@ -409,21 +409,21 @@
         "backfilled_rows": 0,
         "by_option_type": {
           "CC": 78,
-          "CSP": 144
+          "CSP": 145
         },
         "by_tier": {
           "tier_1": 100,
-          "tier_2": 67,
+          "tier_2": 68,
           "tier_3": 41,
           "untiered": 14
         },
         "cc_net_basis": {
-          "expectancy": 39.08,
+          "expectancy": 39.0,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 222,
-          "total_pnl": 8676.0,
-          "win_rate_pct": 58.1,
-          "wins": 129
+          "rows_computable": 223,
+          "total_pnl": 8698.0,
+          "win_rate_pct": 58.3,
+          "wins": 130
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
@@ -432,7 +432,7 @@
           "2026-08-03",
           "2026-12-23"
         ],
-        "expectancy": -12.11,
+        "expectancy": -11.96,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
         "losses": 93,
@@ -492,20 +492,20 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 222,
-        "net_pnl": 8676.0,
+        "net_computable_rows": 223,
+        "net_pnl": 8698.0,
         "note": "strict set re-filtered by CURRENT policy \u2014 rme predicate v2.1: G3 delta band 0.20-0.30, score/tier terms removed (owner ruling 2026-08-13). Rows without a recorded entry delta are excluded (fail closed); historical pause windows not reconstructed.",
         "profit_factor": 0.71,
-        "qualifying": 222,
+        "qualifying": 223,
         "qualifying_target": 25,
-        "settled_rows": 222,
-        "total_pnl_book": -2688.0,
+        "settled_rows": 223,
+        "total_pnl_book": -2666.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 64.4,
-        "win_rate_pct": 58.1,
-        "wins": 129,
-        "wins_book_option_leg": 143
+        "win_rate_book_pct": 64.6,
+        "win_rate_pct": 58.3,
+        "wins": 130,
+        "wins_book_option_leg": 144
       },
       "strict": {
         "assigned_ids": [],
@@ -515,21 +515,21 @@
         "backfilled_rows": 0,
         "by_option_type": {
           "CC": 78,
-          "CSP": 144
+          "CSP": 145
         },
         "by_tier": {
           "tier_1": 100,
-          "tier_2": 67,
+          "tier_2": 68,
           "tier_3": 41,
           "untiered": 14
         },
         "cc_net_basis": {
-          "expectancy": 39.08,
+          "expectancy": 39.0,
           "note": "CC rows adjusted for the share leg (approximation); CSPs unchanged",
-          "rows_computable": 222,
-          "total_pnl": 8676.0,
-          "win_rate_pct": 58.1,
-          "wins": 129
+          "rows_computable": 223,
+          "total_pnl": 8698.0,
+          "win_rate_pct": 58.3,
+          "wins": 130
         },
         "cohort_net_positive": true,
         "dark_window_managed_exit_ids": [],
@@ -538,7 +538,7 @@
           "2026-08-03",
           "2026-12-23"
         ],
-        "expectancy": -12.11,
+        "expectancy": -11.96,
         "expired_rows": 0,
         "expired_wins_counted_but_1dte_deviations": 0,
         "losses": 93,
@@ -598,26 +598,26 @@
         ],
         "managed_loss_target": 4,
         "managed_losses": 50,
-        "net_computable_rows": 222,
-        "net_pnl": 8676.0,
+        "net_computable_rows": 223,
+        "net_pnl": 8698.0,
         "profit_factor": 0.71,
-        "qualifying": 222,
+        "qualifying": 223,
         "qualifying_target": 25,
-        "settled_rows": 222,
-        "total_pnl_book": -2688.0,
+        "settled_rows": 223,
+        "total_pnl_book": -2666.0,
         "unmanaged_loss_flags": [],
         "win_definition": "net-positive (holistic; CC net = option leg + share-leg drift approximation until assignment modeling exists)",
-        "win_rate_book_pct": 64.4,
-        "win_rate_pct": 58.1,
-        "wins": 129,
-        "wins_book_option_leg": 143
+        "win_rate_book_pct": 64.6,
+        "win_rate_pct": 58.3,
+        "wins": 130,
+        "wins_book_option_leg": 144
       }
     },
     "health": {
-      "account_value": 230706.87,
+      "account_value": 230872.55,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.21782619650641527,
+      "cash_reserve_pct": 0.2176698789007182,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -2087,9 +2087,9 @@
           "CSP": {
             "bases": {
               "book": {
-                "annualized_yield": 0.05806699928724163,
+                "annualized_yield": 0.05886192278146073,
                 "avg_loss": -97.96363636363637,
-                "avg_win": 57.483050847457626,
+                "avg_win": 57.18487394957983,
                 "basis": "book",
                 "bootstrap": {
                   "blocks": [
@@ -2118,23 +2118,23 @@
                     "2026-W53"
                   ],
                   "expectancy_ci": {
-                    "hi": 34.52580330004342,
-                    "lo": -21.164759620044588,
-                    "mean": 8.513506629842222,
+                    "hi": 34.443704449558865,
+                    "lo": -20.72684638359977,
+                    "mean": 8.594908340730896,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 2.1884621075882027,
-                    "lo": 1.1749728464007068,
-                    "mean": 1.6764760903912261,
+                    "hi": 2.1979827901033886,
+                    "lo": 1.1782239624600404,
+                    "mean": 1.6859026961752537,
                     "n_rep": 10000
                   },
                   "n_blocks": 23,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.8176100628930818,
-                    "lo": 0.5340881509267431,
-                    "mean": 0.6836847791053478,
+                    "hi": 0.8187919463087249,
+                    "lo": 0.5363128491620112,
+                    "mean": 0.685612493080932,
                     "n_rep": 10000
                   }
                 },
@@ -2142,7 +2142,7 @@
                 "collateral_modelled": false,
                 "concentration": {
                   "badge": false,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = -23.4% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = -23.1% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
@@ -2156,30 +2156,30 @@
                     "NOW",
                     "KLAC"
                   ],
-                  "top1": -0.2064516129032258,
-                  "top3": -0.23440860215053763
+                  "top1": -0.20324629498941427,
+                  "top3": -0.23076923076923078
                 },
                 "ex_top_contributors": {
-                  "expectancy": 10.129411764705882,
+                  "expectancy": 10.198830409356725,
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
                     "paper_trades:326"
                   ],
-                  "n_remaining": 170,
+                  "n_remaining": 171,
                   "state": "OK",
                   "tickers": [
                     "NOW",
                     "NOW",
                     "KLAC"
                   ],
-                  "value": 1722.0
+                  "value": 1744.0
                 },
-                "expectancy": 8.063583815028903,
+                "expectancy": 8.14367816091954,
                 "expectancy_ci": {
-                  "hi": 34.52580330004342,
-                  "lo": -21.164759620044588,
-                  "mean": 8.513506629842222,
+                  "hi": 34.443704449558865,
+                  "lo": -20.72684638359977,
+                  "mean": 8.594908340730896,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -2361,14 +2361,15 @@
                   "paper_trades:383",
                   "paper_trades:384",
                   "paper_trades:385",
-                  "paper_trades:386"
+                  "paper_trades:386",
+                  "paper_trades:388"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 1.7042177636604883,
+                "loss_over_win": 1.713104001068733,
                 "loss_over_win_ci": {
-                  "hi": 2.1884621075882027,
-                  "lo": 1.1749728464007068,
-                  "mean": 1.6764760903912261,
+                  "hi": 2.1979827901033886,
+                  "lo": 1.1782239624600404,
+                  "mean": 1.6859026961752537,
                   "n_rep": 10000
                 },
                 "loss_side_bar": 1.5,
@@ -2380,29 +2381,29 @@
                 },
                 "max_drawdown": -2339.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 173,
+                "n": 174,
                 "n_blocks": 23,
                 "n_losses": 55,
                 "n_scratch": 0,
-                "n_wins": 118,
+                "n_wins": 119,
                 "share_leg_total": 0.0,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": 1395.0,
-                "win_rate": 0.6820809248554913,
+                "total": 1417.0,
+                "win_rate": 0.6839080459770115,
                 "win_rate_ci": {
-                  "hi": 0.8176100628930818,
-                  "lo": 0.5340881509267431,
-                  "mean": 0.6836847791053478,
+                  "hi": 0.8187919463087249,
+                  "lo": 0.5363128491620112,
+                  "mean": 0.685612493080932,
                   "n_rep": 10000
                 },
                 "yield_badges": []
               },
               "net": {
-                "annualized_yield": 0.05806699928724163,
+                "annualized_yield": 0.05886192278146073,
                 "avg_loss": -97.96363636363637,
-                "avg_win": 57.483050847457626,
+                "avg_win": 57.18487394957983,
                 "basis": "net",
                 "bootstrap": {
                   "blocks": [
@@ -2431,23 +2432,23 @@
                     "2026-W53"
                   ],
                   "expectancy_ci": {
-                    "hi": 34.52580330004342,
-                    "lo": -21.164759620044588,
-                    "mean": 8.513506629842222,
+                    "hi": 34.443704449558865,
+                    "lo": -20.72684638359977,
+                    "mean": 8.594908340730896,
                     "n_rep": 10000
                   },
                   "loss_over_win_ci": {
-                    "hi": 2.1884621075882027,
-                    "lo": 1.1749728464007068,
-                    "mean": 1.6764760903912261,
+                    "hi": 2.1979827901033886,
+                    "lo": 1.1782239624600404,
+                    "mean": 1.6859026961752537,
                     "n_rep": 10000
                   },
                   "n_blocks": 23,
                   "thin": false,
                   "win_rate_ci": {
-                    "hi": 0.8176100628930818,
-                    "lo": 0.5340881509267431,
-                    "mean": 0.6836847791053478,
+                    "hi": 0.8187919463087249,
+                    "lo": 0.5363128491620112,
+                    "mean": 0.685612493080932,
                     "n_rep": 10000
                   }
                 },
@@ -2455,7 +2456,7 @@
                 "collateral_modelled": false,
                 "concentration": {
                   "badge": false,
-                  "badge_text": "CONCENTRATED \u2014 top 3 = -23.4% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
+                  "badge_text": "CONCENTRATED \u2014 top 3 = -23.1% (#paper_trades:286, #paper_trades:352, #paper_trades:326)",
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
@@ -2469,30 +2470,30 @@
                     "NOW",
                     "KLAC"
                   ],
-                  "top1": -0.2064516129032258,
-                  "top3": -0.23440860215053763
+                  "top1": -0.20324629498941427,
+                  "top3": -0.23076923076923078
                 },
                 "ex_top_contributors": {
-                  "expectancy": 10.129411764705882,
+                  "expectancy": 10.198830409356725,
                   "ids": [
                     "paper_trades:286",
                     "paper_trades:352",
                     "paper_trades:326"
                   ],
-                  "n_remaining": 170,
+                  "n_remaining": 171,
                   "state": "OK",
                   "tickers": [
                     "NOW",
                     "NOW",
                     "KLAC"
                   ],
-                  "value": 1722.0
+                  "value": 1744.0
                 },
-                "expectancy": 8.063583815028903,
+                "expectancy": 8.14367816091954,
                 "expectancy_ci": {
-                  "hi": 34.52580330004342,
-                  "lo": -21.164759620044588,
-                  "mean": 8.513506629842222,
+                  "hi": 34.443704449558865,
+                  "lo": -20.72684638359977,
+                  "mean": 8.594908340730896,
                   "n_rep": 10000
                 },
                 "expectancy_verdict": {
@@ -2674,14 +2675,15 @@
                   "paper_trades:383",
                   "paper_trades:384",
                   "paper_trades:385",
-                  "paper_trades:386"
+                  "paper_trades:386",
+                  "paper_trades:388"
                 ],
                 "lane": "PAPER",
-                "loss_over_win": 1.7042177636604883,
+                "loss_over_win": 1.713104001068733,
                 "loss_over_win_ci": {
-                  "hi": 2.1884621075882027,
-                  "lo": 1.1749728464007068,
-                  "mean": 1.6764760903912261,
+                  "hi": 2.1979827901033886,
+                  "lo": 1.1782239624600404,
+                  "mean": 1.6859026961752537,
                   "n_rep": 10000
                 },
                 "loss_side_bar": 1.5,
@@ -2693,28 +2695,28 @@
                 },
                 "max_drawdown": -2339.0,
                 "max_drawdown_badge": "LOWER BOUND \u2014 realized closes only",
-                "n": 173,
+                "n": 174,
                 "n_blocks": 23,
                 "n_losses": 55,
                 "n_scratch": 0,
-                "n_wins": 118,
+                "n_wins": 119,
                 "share_leg_total": 0.0,
                 "state": "OK",
                 "thin": false,
                 "thin_badge": null,
-                "total": 1395.0,
-                "win_rate": 0.6820809248554913,
+                "total": 1417.0,
+                "win_rate": 0.6839080459770115,
                 "win_rate_ci": {
-                  "hi": 0.8176100628930818,
-                  "lo": 0.5340881509267431,
-                  "mean": 0.6836847791053478,
+                  "hi": 0.8187919463087249,
+                  "lo": 0.5363128491620112,
+                  "mean": 0.685612493080932,
                   "n_rep": 10000
                 },
                 "yield_badges": []
               }
             },
             "capture_label": "option leg only, by construction",
-            "capture_rate": 0.08300606926097823,
+            "capture_rate": 0.08410493827160494,
             "era": "cohort",
             "identical_badge": "identical by construction",
             "identical_by_construction": true,
@@ -4086,18 +4088,18 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-28T19:28:36.245104+00:00",
+        "as_of": "2026-12-28T19:43:49.186704+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
         "closed_rows": {
-          "paper_trades": 380,
+          "paper_trades": 381,
           "spread_trades": 208
         },
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-28T19:00:23.758083+00:00",
+        "db_mtime": "2026-12-28T19:36:28.018740+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 13460,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4109,7 +4111,7 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-28T13:33:53",
+          "last_ok": "2026-12-28T14:34:50",
           "streak": 0
         },
         "csp_scan": {
@@ -4120,8 +4122,8 @@
       }
     }
   },
-  "generated_at": "2026-12-28T19:28:33.343480+00:00",
-  "generated_at_et": "2026-12-28 14:28 EST",
+  "generated_at": "2026-12-28T19:43:39.323136+00:00",
+  "generated_at_et": "2026-12-28 14:43 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4153,7 +4155,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": false
+      "running": true
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4318,11 +4320,11 @@
       ]
     },
     "csp_execution.log": {
-      "count_today": 30,
+      "count_today": 35,
       "last": [
-        "2026-12-28 13:44:36,936 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER JOB: csp_scan scan has failed 24 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out\" to buddy \"+[redacted]\"']' ",
-        "2026-12-28 13:44:36,936 [empire.job_health] ERROR: SCAN-FAILURE ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE PAPER JOB: csp_scan scan has failed 24 consecutive slots \u2014 trade flow (and go-live gate progress) is stalled. last error: timed out",
-        "2026-12-28 13:44:36,940 [empire.csp_exec] ERROR: CSP scan fetch failed: timed out"
+        "2026-12-28 14:30:41,940 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER CLOSED \u2705: NKE CSP \u2014 PROFIT_TARGET \u2014 $+22 (+52.4%)\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 14:30:41,940 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-28 14:37:41,975 [empire.csp_exec] ERROR: CSP scan fetch failed (attempt 1/2): timed out"
       ]
     },
     "daily_briefing.log": {
@@ -4334,18 +4336,19 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 2,
+      "count_today": 3,
       "last": [
         "2026-12-28 12:30:38,262 [empire.spread_scanners] WARNING: IC scan XLE chain failed: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-28 13:31:02,814 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-28 13:31:02,814 [empire.dashboard] ERROR: CC scan QBTS: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-28 14:31:01,187 [wheel.signal_engine] ERROR: Option chain lookup failed for XOM: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "intraday.log": {
-      "count_today": 6,
+      "count_today": 8,
       "last": [
-        "2026-12-28 11:30:20,021 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 13:00:19,101 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 13:00:19,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 13:00:19,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 14:30:21,082 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 14:30:21,083 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     },
     "morning-scan.log": {
@@ -4357,19 +4360,19 @@
       ]
     },
     "paper_execution.log": {
-      "count_today": 62,
+      "count_today": 82,
       "last": [
-        "2026-12-28 13:35:43,055 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
-        "2026-12-28 13:35:58,078 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: UCO edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 13:35:58,079 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
+        "2026-12-28 14:36:40,577 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False",
+        "2026-12-28 14:36:55,611 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE PAPER WATCH: QBTS edge 75 \u2014 would open but blocked: DTE 53 outside the ratified CC window 20-45\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 14:36:55,612 [empire.alerts] ERROR: send_imessage returned False \u2014 recording sent=False"
       ]
     },
     "positions_sync.log": {
-      "count_today": 20,
+      "count_today": 22,
       "last": [
-        "2026-12-28 13:30:19,046 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 14:00:21,031 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 14:00:21,032 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 14:00:21,032 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 14:30:21,082 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 14:30:21,085 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     },
     "premarket.log": {
@@ -4404,41 +4407,41 @@
       ]
     },
     "shadow-sweep.log": {
-      "count_today": 16,
+      "count_today": 20,
       "last": [
-        "2026-12-28 13:35:18,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 13:36:02,341 [position_marks] INFO: shadow sweep 2026-12-28T13:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-28 13:36:02,341 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-28 14:35:20,499 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 14:36:28,020 [position_marks] INFO: shadow sweep 2026-12-28T14:35:20: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-28 14:36:28,021 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "shadow_sweep.log": {
-      "count_today": 16,
+      "count_today": 20,
       "last": [
-        "2026-12-28 13:35:18,101 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 13:36:02,341 [position_marks] INFO: shadow sweep 2026-12-28T13:35:18: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
-        "2026-12-28 13:36:02,341 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
+        "2026-12-28 14:35:20,499 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
+        "2026-12-28 14:36:28,020 [position_marks] INFO: shadow sweep 2026-12-28T14:35:20: 41 lifetime(s), 41 priced, 0 no-quote, 0 failed, 0 with no trade, 0 newly admitted",
+        "2026-12-28 14:36:28,021 [empire.shadow_sweep] INFO: admitted 0 (0 PARTIAL); swept 41 lifetime(s): {'PRICED': 41, 'NO_QUOTE': 0, 'NON_FINITE': 0}; failed=[] missing=[]"
       ]
     },
     "spread_execution.log": {
-      "count_today": 20,
+      "count_today": 25,
       "last": [
-        "2026-12-28 13:30:19,048 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.",
-        "2026-12-28 13:36:55,971 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
-        "2026-12-28 13:36:55,972 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
+        "2026-12-28 14:36:09,567 [empire.spread_exec] WARNING: scan fetch failed (http://localhost:5050/api/scan/put-credit-spreads?show_all=true): timed out",
+        "2026-12-28 14:37:02,028 [empire.scheduled] ERROR: iMessage error: Command '['osascript', '-e', 'tell application \"Messages\" to send \"EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window.\" to buddy \"+[redacted]\"']' timed out after 15 seconds",
+        "2026-12-28 14:37:02,028 [wheel.scanner] ERROR: TOKEN ALERT UNDELIVERED (send_imessage returned False) \u2014 intended message: EMPIRE ALL AUTH: Schwab token expires in ~1d (age 6d). Run scheduled/reauth.py today to avoid a dead window."
       ]
     }
   },
   "positions_handoff": {
-    "last_updated": "2026-12-28T19:00:23.763347+00:00",
+    "last_updated": "2026-12-28T19:30:24.478106+00:00",
     "open_count": 0,
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 28.2,
+  "positions_handoff_age_min": 13.4,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-28T19:28:15.274824+00:00",
-    "last_pull_ok": "2026-12-28T19:28:15.274824+00:00",
+    "last_poll": "2026-12-28T19:42:23.628297+00:00",
+    "last_pull_ok": "2026-12-28T19:42:23.628297+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
