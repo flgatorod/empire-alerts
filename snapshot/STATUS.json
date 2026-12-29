@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 901.8,
+    "age_min": 916.9,
     "file": "2026-12-28-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-28T23:02:14",
+      "as_of": "2026-12-28T23:17:18",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,11 +614,11 @@
       }
     },
     "health": {
-      "account_value": 232246.96,
-      "capital_deployed": 0,
-      "cash_available": 502.54,
-      "cash_reserve_pct": 0.21638173434003183,
-      "daily_pnl_pct": 0.0,
+      "account_value": null,
+      "cash_available": null,
+      "cash_reserve_pct": null,
+      "degraded": true,
+      "error": "live account unreadable \u2014 see logs/dashboard.log",
       "halt": {
         "days_halted": null,
         "gate_note": null,
@@ -627,7 +627,8 @@
         "source": null,
         "tripped_at": null
       },
-      "health_status": "YELLOW \u2014 Monitor closely",
+      "health_status": "DEGRADED \u2014 LIVE ACCOUNT NOT AVAILABLE",
+      "live_account": "NOT AVAILABLE",
       "live_lane": {
         "account": "schwab_wheel",
         "basis": "none",
@@ -639,16 +640,7 @@
         "state": "NOT_CONFIGURED",
         "state_source": "live_schwab_wheel"
       },
-      "open_ccs": 0,
-      "open_csps": 0,
-      "pct_deployed": 0.0,
-      "sector_exposure": {},
-      "term_structure": "contango",
-      "total_positions": 0,
-      "unique_underlyings": 0,
-      "vix": 15.4,
-      "vix_regime": "normal",
-      "weekly_pnl_pct": 0.0
+      "vix": 15.4
     },
     "kpi": {
       "bases": [
@@ -4088,7 +4080,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-29T04:02:14.239484+00:00",
+        "as_of": "2026-12-29T04:17:18.722795+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4122,8 +4114,8 @@
       }
     }
   },
-  "generated_at": "2026-12-29T04:02:11.437245+00:00",
-  "generated_at_et": "2026-12-28 23:02 EST",
+  "generated_at": "2026-12-29T04:17:16.781098+00:00",
+  "generated_at_et": "2026-12-28 23:17 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4358,10 +4350,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 2,
+      "count_today": 4,
       "last": [
-        "2026-12-28 15:46:02,688 [wheel.signal_engine] WARNING: IV/HV spread calc failed for OXY: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-28 15:46:20,914 [empire.spread_scanners] WARNING: IC scan EFA chain failed: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-28 15:46:20,914 [empire.spread_scanners] WARNING: IC scan EFA chain failed: Expecting value: line 3 column 9 (char 22)",
+        "[Schwabdev] After authorizing, paste the address bar url here: 2026-12-28 23:17:17,165 [wheel.scanner] ERROR: LIVE ACCOUNT NOT AVAILABLE: EOFError: EOF when reading a line",
+        "2026-12-28 23:17:17,184 [Schwabdev] CRITICAL: Refresh token and Access token are invalid, couldn't get db lock (cannot start a transaction within a transaction)."
       ]
     },
     "eod.log": {
@@ -4520,11 +4513,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 421.9,
+  "positions_handoff_age_min": 437.0,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-29T04:01:07.020658+00:00",
-    "last_pull_ok": "2026-12-29T04:01:07.020658+00:00",
+    "last_poll": "2026-12-29T04:17:17.657549+00:00",
+    "last_pull_ok": "2026-12-29T04:17:17.657549+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
