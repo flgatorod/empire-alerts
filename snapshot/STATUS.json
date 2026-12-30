@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 456.2,
+    "age_min": 471.2,
     "file": "2026-12-30-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-30T15:36:19",
+      "as_of": "2026-12-30T15:51:22",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 227604.0,
+      "account_value": 227693.21,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.22079576808843432,
+      "cash_reserve_pct": 0.22070926050012646,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 16.9,
+      "vix": 16.8,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4094,7 +4094,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-30T20:36:19.951799+00:00",
+        "as_of": "2026-12-30T20:51:23.096377+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4105,7 +4105,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2026-12-30T20:30:04.985901+00:00",
+        "db_mtime": "2026-12-30T20:49:21.940447+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 1459,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4117,19 +4117,19 @@
       "scans": {
         "cc_scan": {
           "last_fail": "2026-12-21T15:45:03",
-          "last_ok": "2026-12-30T14:31:24",
+          "last_ok": "2026-12-30T15:46:34",
           "streak": 0
         },
         "csp_scan": {
           "last_fail": "2026-12-29T15:59:09",
-          "last_ok": "2026-12-30T14:34:06",
+          "last_ok": "2026-12-30T15:49:21",
           "streak": 0
         }
       }
     }
   },
-  "generated_at": "2026-12-30T20:36:19.161582+00:00",
-  "generated_at_et": "2026-12-30 15:36 EST",
+  "generated_at": "2026-12-30T20:51:21.843642+00:00",
+  "generated_at_et": "2026-12-30 15:51 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4319,11 +4319,11 @@
       ]
     },
     "dashboard.log": {
-      "count_today": 4,
+      "count_today": 3,
       "last": [
-        "2026-12-30 14:30:15,137 [empire.dashboard] ERROR: CC scan RGTI: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-30 14:30:15,322 [wheel.signal_engine] WARNING: IV/HV spread calc failed for XOM: Expecting value: line 3 column 9 (char 22)",
-        "2026-12-30 14:31:03,421 [empire.spread_scanners] WARNING: PUT_CREDIT_SPREAD IWM chain failed: Expecting value: line 3 column 9 (char 22)"
+        "2026-12-30 15:45:12,245 [wheel.signal_engine] WARNING: IV/HV spread calc failed for XOM: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-30 15:45:16,942 [empire.spread_scanners] WARNING: IC scan XLK chain failed: Expecting value: line 3 column 9 (char 22)",
+        "2026-12-30 15:47:04,040 [empire.spread_scanners] WARNING: CALL_CREDIT_SPREAD AMD chain failed: Expecting value: line 3 column 9 (char 22)"
       ]
     },
     "regime-monitor-triggers.log": {
@@ -4356,11 +4356,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 6.2,
+  "positions_handoff_age_min": 21.3,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-30T20:35:42.050108+00:00",
-    "last_pull_ok": "2026-12-30T20:35:42.050108+00:00",
+    "last_poll": "2026-12-30T20:49:44.055588+00:00",
+    "last_pull_ok": "2026-12-30T20:49:44.055588+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
