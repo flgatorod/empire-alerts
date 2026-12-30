@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 993.0,
+    "age_min": 1008.1,
     "file": "2026-12-29-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-30T00:33:11",
+      "as_of": "2026-12-30T00:48:14",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 230664.98,
+      "account_value": 230528.18,
       "capital_deployed": 0,
       "cash_available": 502.54,
-      "cash_reserve_pct": 0.21786575491433507,
+      "cash_reserve_pct": 0.21799504077983006,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -4090,7 +4090,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-30T05:33:12.080122+00:00",
+        "as_of": "2026-12-30T05:48:14.750961+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4124,8 +4124,8 @@
       }
     }
   },
-  "generated_at": "2026-12-30T05:33:10.871860+00:00",
-  "generated_at_et": "2026-12-30 00:33 EST",
+  "generated_at": "2026-12-30T05:48:13.832882+00:00",
+  "generated_at_et": "2026-12-30 00:48 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4312,11 +4312,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 513.1,
+  "positions_handoff_age_min": 528.2,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-30T05:31:41.715139+00:00",
-    "last_pull_ok": "2026-12-30T05:31:41.715139+00:00",
+    "last_poll": "2026-12-30T05:47:44.057755+00:00",
+    "last_pull_ok": "2026-12-30T05:47:44.057755+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
