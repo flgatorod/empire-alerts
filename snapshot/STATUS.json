@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 1434.7,
-    "file": "2026-12-30-daily.md"
+    "age_min": 9.8,
+    "file": "2026-12-31-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2026-12-31T07:54:50",
+      "as_of": "2026-12-31T08:09:53",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -614,10 +614,10 @@
       }
     },
     "health": {
-      "account_value": 228167.47,
+      "account_value": 228007.7,
       "capital_deployed": 0,
       "cash_available": 552.54,
-      "cash_reserve_pct": 0.24216423138670906,
+      "cash_reserve_pct": 0.24233392117897773,
       "daily_pnl_pct": 0.0,
       "halt": {
         "days_halted": null,
@@ -646,7 +646,7 @@
       "term_structure": "contango",
       "total_positions": 0,
       "unique_underlyings": 0,
-      "vix": 18.1,
+      "vix": 18.0,
       "vix_regime": "normal",
       "weekly_pnl_pct": 0.0
     },
@@ -4094,7 +4094,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2026-12-31T12:54:50.407485+00:00",
+        "as_of": "2026-12-31T13:09:53.633081+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4128,8 +4128,8 @@
       }
     }
   },
-  "generated_at": "2026-12-31T12:54:48.988566+00:00",
-  "generated_at_et": "2026-12-31 07:54 EST",
+  "generated_at": "2026-12-31T13:09:52.527701+00:00",
+  "generated_at_et": "2026-12-31 08:09 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4317,6 +4317,13 @@
         "2026-12-31 07:01:20,289 [yfinance] ERROR: HTTP Error 404: {\"quoteSummary\":{\"result\":null,\"error\":{\"code\":\"Not Found\",\"description\":\"No fundamentals data found for symbol: XLY\"}}}",
         "2026-12-31 07:01:20,850 [yfinance] ERROR: XLY: No earnings dates found, symbol may be delisted"
       ]
+    },
+    "regime-monitor-triggers.log": {
+      "count_today": 2,
+      "last": [
+        "2026-12-31 08:00:03,823 [yfinance] ERROR: $BZ=F: possibly delisted; no price data found  (period=2d)",
+        "2026-12-31 08:00:03,824 [empire.regime_monitor] WARNING: yfinance BZ=F fetch failed: single positional indexer is out-of-bounds"
+      ]
     }
   },
   "positions_handoff": {
@@ -4325,11 +4332,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 954.7,
+  "positions_handoff_age_min": 969.8,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2026-12-31T12:54:09.381872+00:00",
-    "last_pull_ok": "2026-12-31T12:54:09.381872+00:00",
+    "last_poll": "2026-12-31T13:08:11.389005+00:00",
+    "last_pull_ok": "2026-12-31T13:08:11.389005+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
