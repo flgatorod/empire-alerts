@@ -1,11 +1,11 @@
 {
   "briefing": {
-    "age_min": 271.5,
+    "age_min": 286.5,
     "file": "2027-01-01-daily.md"
   },
   "dashboard": {
     "gate": {
-      "as_of": "2027-01-01T12:31:32",
+      "as_of": "2027-01-01T12:46:35",
       "calibration": {
         "assigned_ids": [],
         "assigned_note": "ASSIGNED rows qualify but are excluded from wins, losses, win rate, expectancy and net_pnl \u2014 the cycle is unfinished and the credit's offset is unrealized in the share lot",
@@ -4116,7 +4116,7 @@
       },
       "objective": "expectancy per trade, loss side under 1.5x win side, capture rate - not win rate, not total P&L.",
       "provenance": {
-        "as_of": "2027-01-01T17:31:32.623825+00:00",
+        "as_of": "2027-01-01T17:46:35.481495+00:00",
         "bootstrap_b": 10000,
         "bootstrap_seed": "[redacted]",
         "ci_alpha": 0.05,
@@ -4127,7 +4127,7 @@
         "cohort_start": "2026-07-07",
         "db": "trades.db",
         "db_bytes": "[redacted]",
-        "db_mtime": "2027-01-01T17:30:05.474984+00:00",
+        "db_mtime": "2027-01-01T17:33:33.943827+00:00",
         "schema_checked_at_read": true,
         "serving_pid": 1459,
         "stale_process_risk": "NONE \u2014 schema is re-read per request, not cached"
@@ -4144,14 +4144,14 @@
         },
         "csp_scan": {
           "last_fail": "2026-12-29T15:59:09",
-          "last_ok": "2027-01-01T11:03:40",
+          "last_ok": "2027-01-01T12:33:33",
           "streak": 0
         }
       }
     }
   },
-  "generated_at": "2027-01-01T17:31:30.325427+00:00",
-  "generated_at_et": "2027-01-01 12:31 EST",
+  "generated_at": "2027-01-01T17:46:34.426875+00:00",
+  "generated_at_et": "2027-01-01 12:46 EST",
   "kill_switch_flag_present": false,
   "lane_note": "Automation is PAPER. LIVE lane = Stage 2a (CSP-only, typed CONFIRMED). Label every figure PAPER or LIVE.",
   "launchd_jobs": [
@@ -4183,7 +4183,7 @@
     {
       "label": "com.empire.csp-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.daily-briefing",
@@ -4288,7 +4288,7 @@
     {
       "label": "com.empire.spread-execution",
       "last_exit": 0,
-      "running": true
+      "running": false
     },
     {
       "label": "com.empire.token-check",
@@ -4354,11 +4354,11 @@
     "open_option_positions": [],
     "source": "positions_sync reconciled against live Schwab API"
   },
-  "positions_handoff_age_min": 1.5,
+  "positions_handoff_age_min": 16.5,
   "relay_heartbeat": {
     "deferred": 0,
-    "last_poll": "2027-01-01T17:30:09.508756+00:00",
-    "last_pull_ok": "2027-01-01T17:30:09.508756+00:00",
+    "last_poll": "2027-01-01T17:46:11.868054+00:00",
+    "last_pull_ok": "2027-01-01T17:46:11.868054+00:00",
     "pending": 0,
     "pull_error": "",
     "pull_failures": 0,
